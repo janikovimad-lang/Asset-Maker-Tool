@@ -1,0 +1,205 @@
+{
+  "without_amt": {
+    "knight": {
+      "scene_triangles": 50912,
+      "triangles": 50912,
+      "vertices": 25709,
+      "bounds": {
+        "min": [
+          -1.0806683015823364,
+          2.980232241545089e-10,
+          -0.6000000238418579
+        ],
+        "max": [
+          0.929999993443489,
+          2.8846681118011475,
+          0.6000000238418579
+        ],
+        "size": [
+          2.0106682950258254,
+          2.884668111503124,
+          1.2000000476837158
+        ],
+        "center": [
+          -0.07533415406942368,
+          1.4423340560495854,
+          0.0
+        ]
+      },
+      "nodes": 78,
+      "warnings": [],
+      "bytes": 423092
+    },
+    "throne": {
+      "scene_triangles": 30444,
+      "triangles": 30444,
+      "vertices": 15324,
+      "bounds": {
+        "min": [
+          -0.7099999785423279,
+          -0.01999999821186066,
+          -0.5899999737739563
+        ],
+        "max": [
+          0.7099999785423279,
+          2.694999997019768,
+          0.7100000083446503
+        ],
+        "size": [
+          1.4199999570846558,
+          2.7149999952316284,
+          1.2999999821186066
+        ],
+        "center": [
+          0.0,
+          1.3374999994039536,
+          0.060000017285346985
+        ]
+      },
+      "nodes": 43,
+      "warnings": [],
+      "bytes": 185040
+    },
+    "cat": {
+      "scene_triangles": 33968,
+      "triangles": 33968,
+      "vertices": 17316,
+      "bounds": {
+        "min": [
+          -0.7200000286102295,
+          -1.7881393449270533e-09,
+          -0.7200000286102295
+        ],
+        "max": [
+          0.728084146976471,
+          2.109721872806549,
+          0.7200000286102295
+        ],
+        "size": [
+          1.4480841755867004,
+          2.1097218745946886,
+          1.440000057220459
+        ],
+        "center": [
+          0.0040420591831207275,
+          1.054860935509205,
+          0.0
+        ]
+      },
+      "nodes": 53,
+      "warnings": [],
+      "bytes": 366160
+    },
+    "source": {
+      "bytes_utf8": 11671,
+      "lines": 144,
+      "python_lexical_tokens": 4851
+    }
+  },
+  "with_amt": {
+    "knight": {
+      "scene_triangles": 28132,
+      "triangles": 16792,
+      "vertices": 15413,
+      "bounds": {
+        "min": [
+          -1.0788314652442932,
+          2.980232241545089e-10,
+          -0.6000000238418579
+        ],
+        "max": [
+          0.929999993443489,
+          2.884694814682007,
+          0.6000000238418579
+        ],
+        "size": [
+          2.0088314586877822,
+          2.8846948143839835,
+          1.2000000476837158
+        ],
+        "center": [
+          -0.07441573590040207,
+          1.442347407490015,
+          0.0
+        ]
+      },
+      "nodes": 78,
+      "warnings": [],
+      "bytes": 394776
+    },
+    "throne": {
+      "scene_triangles": 19456,
+      "triangles": 11328,
+      "vertices": 8006,
+      "bounds": {
+        "min": [
+          -0.7099999785423279,
+          1.341104505225843e-09,
+          -0.5899999737739563
+        ],
+        "max": [
+          0.7099999785423279,
+          2.694999997019768,
+          0.7100000083446503
+        ],
+        "size": [
+          1.4199999570846558,
+          2.694999995678663,
+          1.2999999821186066
+        ],
+        "center": [
+          0.0,
+          1.3474999991804362,
+          0.060000017285346985
+        ]
+      },
+      "nodes": 43,
+      "warnings": [],
+      "bytes": 185180
+    },
+    "cat": {
+      "scene_triangles": 15432,
+      "triangles": 10620,
+      "vertices": 10403,
+      "bounds": {
+        "min": [
+          -0.7200000286102295,
+          -1.7881393449270533e-09,
+          -0.7200000286102295
+        ],
+        "max": [
+          0.731202244758606,
+          2.109721872806549,
+          0.7200000286102295
+        ],
+        "size": [
+          1.4512022733688354,
+          2.1097218745946886,
+          1.440000057220459
+        ],
+        "center": [
+          0.005601108074188232,
+          1.054860935509205,
+          0.0
+        ]
+      },
+      "nodes": 53,
+      "warnings": [],
+      "bytes": 284048
+    },
+    "source": {
+      "bytes_utf8": 10667,
+      "lines": 155,
+      "python_lexical_tokens": 4406
+    }
+  },
+  "methodology": {
+    "python": "3.12.16",
+    "render": "AMT lookdev for both paths; common focus, direction and lighting; camera distance auto-fits each asset.",
+    "source_count": "Task-specific Python lexical tokens excluding whitespace, comments and structural markers; shared design/review excluded. This is a source-complexity proxy, not LLM usage.",
+    "usage_tokens": null,
+    "runs": "One assistant authored both paths in one working session; no separate model contexts or matched independent LLM runs.",
+    "baseline": "Independent NumPy/SciPy/trimesh modeler with custom rounded boxes, Y-up transforms and piecewise-linear tapered sweeps.",
+    "amt": "AMT primitives, cubic curves with transported frames, mesh validation, shared geometry and compact GLB optimization."
+  }
+}
