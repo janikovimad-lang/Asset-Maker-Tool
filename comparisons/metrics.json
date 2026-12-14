@@ -1,148 +1,143 @@
 {
   "without_amt": {
-    "valve": {
-      "triangles": 11756,
-      "vertices": 8084,
-      "bytes": 335676,
-      "bounds_m": [
-        1.4500000476837158,
-        1.2419999837875366,
-        0.7449999749660492
-      ],
-      "warnings": []
-    },
-    "fracture": {
-      "triangles": 196,
-      "vertices": 588,
-      "bytes": 27528,
-      "bounds_m": [
-        1.4287843704223633,
-        1.40370774269104,
-        1.3982847929000854
-      ],
+    "coral": {
+      "scene_triangles": 10912,
+      "triangles": 10912,
+      "vertices": 6066,
+      "bounds": {
+        "min": [
+          -0.3812967836856842,
+          -0.07999999910593034,
+          -0.40114155411720276
+        ],
+        "max": [
+          0.45321086049079895,
+          1.3524413108825684,
+          0.36385124921798706
+        ],
+        "size": [
+          0.8345076441764832,
+          1.4324413099884987,
+          0.7649928033351898
+        ],
+        "center": [
+          0.03595703840255737,
+          0.636220655888319,
+          -0.01864515244960785
+        ]
+      },
+      "nodes": 10,
       "warnings": [],
-      "fragments": 9,
-      "volume_m3": 1.0000000000000002
+      "bytes": 216480
     },
-    "material": {
-      "resolution": [
-        512,
-        512
-      ],
-      "tile_m": 0.4,
-      "maps": [
-        "basecolor",
-        "orm",
-        "normal",
-        "height"
-      ],
-      "total_map_bytes": 1059318
+    "hoses": {
+      "scene_triangles": 5416,
+      "triangles": 5416,
+      "vertices": 3270,
+      "bounds": {
+        "min": [
+          -0.4172441363334656,
+          0.010000000894069674,
+          -0.09000000357627869
+        ],
+        "max": [
+          0.6149999916553497,
+          1.0799999991059304,
+          0.40299999713897705
+        ],
+        "size": [
+          1.0322441279888153,
+          1.0699999982118606,
+          0.49300000071525574
+        ],
+        "center": [
+          0.09887792766094206,
+          0.545,
+          0.15649999678134918
+        ]
+      },
+      "nodes": 18,
+      "warnings": [],
+      "bytes": 114404
     },
-    "audio": {
-      "steel_on_steel": {
-        "duration_s": 1.2,
-        "sample_rate": 48000,
-        "channels": 1,
-        "peak_dbfs": -2.0,
-        "rms_dbfs": -20.531205103152878,
-        "normalization_gain_db": -0.3671028389406525
-      },
-      "steel_on_concrete": {
-        "duration_s": 1.2,
-        "sample_rate": 48000,
-        "channels": 1,
-        "peak_dbfs": -2.0,
-        "rms_dbfs": -24.345672295173365,
-        "normalization_gain_db": 0.31593277906185513
-      },
-      "steel_on_wood": {
-        "duration_s": 1.2,
-        "sample_rate": 48000,
-        "channels": 1,
-        "peak_dbfs": -2.0,
-        "rms_dbfs": -25.45267954466389,
-        "normalization_gain_db": -2.0027166318803644
-      }
+    "source": {
+      "bytes_utf8": 3912,
+      "python_lexical_tokens": 1316
     }
   },
   "with_amt": {
-    "valve": {
-      "triangles": 10732,
-      "vertices": 10286,
-      "bytes": 499460,
-      "bounds_m": [
-        1.4500000476837158,
-        1.2419999837875366,
-        0.7449999749660492
-      ],
-      "warnings": []
-    },
-    "fracture": {
-      "triangles": 904,
-      "vertices": 2712,
-      "bytes": 113048,
-      "bounds_m": [
-        1.4287843704223633,
-        1.40370774269104,
-        1.3982847929000854
-      ],
+    "coral": {
+      "scene_triangles": 3440,
+      "triangles": 3440,
+      "vertices": 2234,
+      "bounds": {
+        "min": [
+          -0.3852943778038025,
+          -0.07999999910593034,
+          -0.40109044313430786
+        ],
+        "max": [
+          0.4520605802536011,
+          1.353296160697937,
+          0.3675808608531952
+        ],
+        "size": [
+          0.8373549580574036,
+          1.4332961598038674,
+          0.768671303987503
+        ],
+        "center": [
+          0.03338310122489929,
+          0.6366480807960033,
+          -0.016754791140556335
+        ]
+      },
+      "nodes": 9,
       "warnings": [],
-      "fragments": 9,
-      "volume_m3": 0.9999999999999999
+      "bytes": 67192
     },
-    "material": {
-      "resolution": [
-        512,
-        512
-      ],
-      "tile_m": 0.4,
-      "maps": [
-        "basecolor",
-        "orm",
-        "normal",
-        "height"
-      ],
-      "total_map_bytes": 981322
+    "hoses": {
+      "scene_triangles": 2676,
+      "triangles": 2128,
+      "vertices": 1365,
+      "bounds": {
+        "min": [
+          -0.4174184501171112,
+          0.010000000894069674,
+          -0.09000000357627869
+        ],
+        "max": [
+          0.6149999916553497,
+          1.0799999991059304,
+          0.40373969078063965
+        ],
+        "size": [
+          1.032418441772461,
+          1.0699999982118606,
+          0.49373969435691833
+        ],
+        "center": [
+          0.09879077076911924,
+          0.545,
+          0.15686984360218048
+        ]
+      },
+      "nodes": 17,
+      "warnings": [],
+      "bytes": 43228
     },
-    "audio": {
-      "steel_on_steel": {
-        "duration_s": 1.2,
-        "sample_rate": 48000,
-        "channels": 1,
-        "peak_dbfs": -2.0,
-        "rms_dbfs": -22.348982222520103,
-        "normalization_gain_db": -3.5168171810766635
-      },
-      "steel_on_concrete": {
-        "duration_s": 1.2,
-        "sample_rate": 48000,
-        "channels": 1,
-        "peak_dbfs": -2.0,
-        "rms_dbfs": -23.462731788835207,
-        "normalization_gain_db": -2.3378311253693638
-      },
-      "steel_on_wood": {
-        "duration_s": 1.2,
-        "sample_rate": 48000,
-        "channels": 1,
-        "peak_dbfs": -2.0,
-        "rms_dbfs": -23.880489887404714,
-        "normalization_gain_db": -2.2280313172528916
-      }
+    "source": {
+      "bytes_utf8": 1828,
+      "python_lexical_tokens": 591
     }
   },
   "methodology": {
-    "baseline_authoring_lines": 106,
-    "amt_authoring_lines": 65,
-    "shared_design_lines": 37,
-    "line_count_method": "Physical lines including comments, blank lines, imports and entry point; shared design/review excluded. Not token count.",
     "python": "3.13.5",
-    "numpy": "2.3.5",
-    "scipy": "1.17.0",
-    "pillow": "12.3.0",
-    "trimesh": "4.11.1",
-    "matplotlib": "3.10.8",
-    "amt": "1.0.0",
-    "runs": "One authoring implementation per condition, not independent LLM runs."
+    "source_count": "Python lexical tokens excluding whitespace, comments and structural markers; shared design/review excluded. Not LLM usage.",
+    "usage_tokens": null,
+    "runs": "One assistant authored both paths; no independent model sessions or matched optimization budget.",
+    "render": "AMT lookdev for both; fixed direction, common focus and lighting; camera distance auto-fits each model.",
+    "baseline": "Independent NumPy/SciPy/trimesh, piecewise-linear centerline with smooth vertex normals and interpolated taper, 32 sides and 5 samples per span.",
+    "amt": "Cubic path, transported frame, taper, asset-specific radial and longitudinal sampling, compact GLB. No texture UVs shipped in either path."
   }
 }
