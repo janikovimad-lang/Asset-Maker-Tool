@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "example_composition",
+      "kind": "model.compose",
+      "params": {
+        "definitions": {
+          "foot": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.3,
+                0.04,
+                0.3
+              ],
+              "bevel": 0.005
+            },
+            "material": "paint",
+            "sockets": {
+              "top": {
+                "position": [
+                  0,
+                  0.02,
+                  0
+                ]
+              }
+            }
+          },
+          "post": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.03,
+              "height": 0.22
+            },
+            "material": "steel",
+            "sockets": {
+              "bottom": {
+                "position": [
+                  0,
+                  -0.11,
+                  0
+                ]
+              }
+            },
+            "slots": {
+              "top": "rubber"
+            }
+          },
+          "pin": {
+            "geometry": {
+              "shape": "ring",
+              "outer_radius": 0.02,
+              "inner_radius": 0.01,
+              "height": 0.01
+            },
+            "material": "steel"
+          }
+        },
+        "parts": [
+          {
+            "name": "foot",
+            "definition": "foot"
+          },
+          {
+            "name": "post",
+            "definition": "post",
+            "attach": {
+              "part": "foot",
+              "socket": "top",
+              "own_socket": "bottom"
+            }
+          },
+          {
+            "name": "pin",
+            "definition": "pin",
+            "position": [
+              0.1,
+              0.03,
+              0
+            ],
+            "repeat": {
+              "mode": "radial",
+              "count": 4,
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ]
+            }
+          }
+        ],
+        "checks": [
+          {
+            "kind": "socket_distance",
+            "a": [
+              "foot",
+              "top"
+            ],
+            "b": [
+              "post",
+              "bottom"
+            ],
+            "maximum": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "example_solid",
+      "kind": "model.solid",
+      "params": {
+        "base": {
+          "shape": "box",
+          "size": [
+            0.2,
+            0.03,
+            0.16
+          ]
+        },
+        "operations": [
+          {
+            "operation": "difference",
+            "tool": {
+              "shape": "cylinder",
+              "radius": 0.03,
+              "height": 0.08
+            }
+          }
+        ],
+        "edge_finish": {
+          "kind": "chamfer",
+          "radius": 0.002,
+          "edges": "linear"
+        }
+      }
+    }
+  ]
+}

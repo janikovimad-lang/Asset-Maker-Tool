@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "amt-asset-maker"
+version = "1.0.0"
+description = "Engine-neutral offline asset authoring toolkit"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "Pillow>=10,<13", "scipy>=1.11,<2"]
+[project.optional-dependencies]
+validation = ["trimesh>=4.4,<5"]
+vorbis-validation = ["soundfile>=0.12,<1"]
+cad = ["cadquery>=2.5,<3"]
+dev = ["pytest>=8,<10", "trimesh>=4.4,<5"]
+[project.scripts]
+amt = "amt.cli:main"
+[tool.setuptools.packages.find]
+include = ["amt*"]
+
+[tool.setuptools.package-data]
+amt = ["recipe_catalog.json", "authoring_guidance.json", "bridge_helpers/*.mjs", "bridge_helpers/*.gd", "bridge_helpers/*.glsl", "bridge_helpers/*.wgsl", "bridge_helpers/*.gdshaderinc"]

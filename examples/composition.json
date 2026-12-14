@@ -1,0 +1,1494 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "optical_stand",
+      "kind": "model.compose",
+      "params": {
+        "materials": {
+          "navy": {
+            "name": "anodized_navy",
+            "color": [
+              0.045,
+              0.13,
+              0.2,
+              1
+            ],
+            "metallic": 0.75,
+            "roughness": 0.28
+          },
+          "alloy": {
+            "name": "machined_aluminium",
+            "color": [
+              0.63,
+              0.67,
+              0.72,
+              1
+            ],
+            "metallic": 0.9,
+            "roughness": 0.26
+          },
+          "gold": {
+            "name": "brass",
+            "color": [
+              0.55,
+              0.3,
+              0.065,
+              1
+            ],
+            "metallic": 0.9,
+            "roughness": 0.27
+          },
+          "dark": {
+            "name": "black_polymer",
+            "color": [
+              0.022,
+              0.028,
+              0.034,
+              1
+            ],
+            "metallic": 0.05,
+            "roughness": 0.78
+          },
+          "lens": {
+            "name": "coated_optic",
+            "color": [
+              0.035,
+              0.25,
+              0.28,
+              1
+            ],
+            "metallic": 0.75,
+            "roughness": 0.14
+          },
+          "orange": {
+            "name": "safety_orange",
+            "color": [
+              0.8,
+              0.22,
+              0.025,
+              1
+            ],
+            "metallic": 0.25,
+            "roughness": 0.42
+          },
+          "feet": {
+            "name": "rubber_foot",
+            "color": [
+              0.023,
+              0.022,
+              0.021,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.94
+          }
+        },
+        "definitions": {
+          "base": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.48,
+                0.065,
+                0.37
+              ],
+              "bevel": 0.014,
+              "segments": 3
+            },
+            "material": "navy",
+            "slots": {
+              "y_pos": "alloy"
+            },
+            "sockets": {
+              "column": {
+                "position": [
+                  0,
+                  0.0325,
+                  0
+                ]
+              }
+            }
+          },
+          "foot": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.033,
+              "height": 0.023,
+              "segments": 24
+            },
+            "material": "feet"
+          },
+          "column": {
+            "geometry": {
+              "shape": "lathe",
+              "profile": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  0.063,
+                  0
+                ],
+                [
+                  0.063,
+                  0.055
+                ],
+                [
+                  0.04,
+                  0.07
+                ],
+                [
+                  0.04,
+                  0.41
+                ],
+                [
+                  0.052,
+                  0.42
+                ],
+                [
+                  0.052,
+                  0.46
+                ],
+                [
+                  0,
+                  0.46
+                ]
+              ],
+              "segments": 48
+            },
+            "material": "alloy",
+            "sockets": {
+              "base": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "head": {
+                "position": [
+                  0,
+                  0.46,
+                  0
+                ]
+              }
+            }
+          },
+          "head": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.24,
+                0.115,
+                0.14
+              ],
+              "bevel": 0.012,
+              "segments": 3
+            },
+            "material": "navy",
+            "slots": {
+              "x_pos": "alloy",
+              "x_neg": "alloy"
+            },
+            "sockets": {
+              "base": {
+                "position": [
+                  0,
+                  -0.0575,
+                  0
+                ]
+              },
+              "optic": {
+                "position": [
+                  0,
+                  0,
+                  0.07
+                ],
+                "rotation": [
+                  90,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "optic": {
+            "geometry": {
+              "shape": "lathe",
+              "profile": [
+                [
+                  0.025,
+                  0
+                ],
+                [
+                  0.051,
+                  0
+                ],
+                [
+                  0.056,
+                  0.012
+                ],
+                [
+                  0.056,
+                  0.055
+                ],
+                [
+                  0.043,
+                  0.062
+                ],
+                [
+                  0.043,
+                  0.085
+                ],
+                [
+                  0.025,
+                  0.085
+                ]
+              ],
+              "segments": 64
+            },
+            "material": "dark",
+            "slots": {
+              "top": "alloy",
+              "bottom": "alloy"
+            },
+            "sockets": {
+              "base": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "lens": {
+            "geometry": {
+              "shape": "sphere",
+              "radius": 0.024,
+              "segments": 32,
+              "rings": 12
+            },
+            "material": "lens"
+          },
+          "knob": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.033,
+              "height": 0.027,
+              "segments": 40
+            },
+            "material": "gold",
+            "slots": {
+              "top": "dark"
+            }
+          },
+          "bolt": {
+            "geometry": {
+              "shape": "extrude",
+              "polygon": [
+                [
+                  0.007,
+                  0
+                ],
+                [
+                  0.0035,
+                  0.006062
+                ],
+                [
+                  -0.0035,
+                  0.006062
+                ],
+                [
+                  -0.007,
+                  0
+                ],
+                [
+                  -0.0035,
+                  -0.006062
+                ],
+                [
+                  0.0035,
+                  -0.006062
+                ]
+              ],
+              "height": 0.006
+            },
+            "material": "alloy"
+          },
+          "stripe": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.017,
+                0.025,
+                0.002
+              ],
+              "bevel": 0.0005,
+              "segments": 1
+            },
+            "material": "orange"
+          },
+          "ridge": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.006,
+                0.012,
+                0.014
+              ],
+              "bevel": 0.001,
+              "segments": 1
+            },
+            "material": "dark"
+          },
+          "panel": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.105,
+                0.075,
+                0.006
+              ],
+              "bevel": 0.002,
+              "segments": 2
+            },
+            "material": "dark"
+          }
+        },
+        "parts": [
+          {
+            "name": "base",
+            "definition": "base",
+            "position": [
+              0,
+              0.055,
+              0
+            ]
+          },
+          {
+            "name": "column",
+            "definition": "column",
+            "attach": {
+              "part": "base",
+              "socket": "column",
+              "own_socket": "base"
+            }
+          },
+          {
+            "name": "head",
+            "definition": "head",
+            "attach": {
+              "part": "column",
+              "socket": "head",
+              "own_socket": "base"
+            }
+          },
+          {
+            "name": "optic",
+            "definition": "optic",
+            "attach": {
+              "part": "head",
+              "socket": "optic",
+              "own_socket": "base"
+            }
+          },
+          {
+            "name": "lens",
+            "definition": "lens",
+            "parent": "optic",
+            "position": [
+              0,
+              0.075,
+              0
+            ]
+          },
+          {
+            "name": "adjustment",
+            "definition": "knob",
+            "parent": "head",
+            "position": [
+              0.133,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              -90
+            ]
+          },
+          {
+            "name": "foot_a",
+            "definition": "foot",
+            "position": [
+              -0.19,
+              0.0115,
+              -0.135
+            ],
+            "repeat": {
+              "mode": "linear",
+              "count": 2,
+              "step": [
+                0.38,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "name": "foot_b",
+            "definition": "foot",
+            "position": [
+              -0.19,
+              0.0115,
+              0.135
+            ],
+            "repeat": {
+              "mode": "linear",
+              "count": 2,
+              "step": [
+                0.38,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "name": "corner_a",
+            "definition": "bolt",
+            "parent": "base",
+            "position": [
+              -0.2,
+              0.035,
+              -0.145
+            ],
+            "repeat": {
+              "mode": "linear",
+              "count": 2,
+              "step": [
+                0.4,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "name": "corner_b",
+            "definition": "bolt",
+            "parent": "base",
+            "position": [
+              -0.2,
+              0.035,
+              0.145
+            ],
+            "repeat": {
+              "mode": "linear",
+              "count": 2,
+              "step": [
+                0.4,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "name": "knurl",
+            "definition": "ridge",
+            "parent": "optic",
+            "position": [
+              0.055,
+              0.035,
+              0
+            ],
+            "repeat": {
+              "mode": "radial",
+              "count": 16,
+              "center": [
+                0,
+                0,
+                0
+              ],
+              "axis": [
+                0,
+                1,
+                0
+              ]
+            }
+          },
+          {
+            "name": "sidepanel",
+            "definition": "panel",
+            "parent": "head",
+            "position": [
+              0,
+              0,
+              -0.073
+            ]
+          },
+          {
+            "name": "indicator",
+            "definition": "stripe",
+            "parent": "head",
+            "position": [
+              -0.035,
+              0,
+              -0.077
+            ],
+            "repeat": {
+              "mode": "linear",
+              "count": 5,
+              "step": [
+                0.0175,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "checks": [
+          {
+            "kind": "socket_distance",
+            "a": [
+              "base",
+              "column"
+            ],
+            "b": [
+              "column",
+              "base"
+            ],
+            "maximum": 0
+          },
+          {
+            "kind": "socket_distance",
+            "a": [
+              "column",
+              "head"
+            ],
+            "b": [
+              "head",
+              "base"
+            ],
+            "maximum": 0
+          },
+          {
+            "kind": "socket_distance",
+            "a": [
+              "head",
+              "optic"
+            ],
+            "b": [
+              "optic",
+              "base"
+            ],
+            "maximum": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "powder_coat",
+      "kind": "material.detail",
+      "params": {
+        "style": "painted_metal",
+        "size": 128,
+        "tile_m": 0.5,
+        "seed": 37
+      }
+    },
+    {
+      "id": "calibration_weight",
+      "kind": "model.gear",
+      "params": {
+        "teeth": 16,
+        "radius": 0.048,
+        "bore_radius": 0.012,
+        "thickness": 0.022,
+        "origin": "authored",
+        "material": {
+          "name": "bronze",
+          "color": [
+            0.52,
+            0.29,
+            0.12,
+            1
+          ],
+          "metallic": 0.8,
+          "roughness": 0.36
+        }
+      }
+    },
+    {
+      "id": "tool_rack",
+      "kind": "model.compose",
+      "params": {
+        "definitions": {
+          "rail": {
+            "geometry": {
+              "shape": "extrude",
+              "polygon": [
+                [
+                  -0.03,
+                  -0.025
+                ],
+                [
+                  0.03,
+                  -0.025
+                ],
+                [
+                  0.03,
+                  0.025
+                ],
+                [
+                  0.02,
+                  0.025
+                ],
+                [
+                  0.02,
+                  -0.013
+                ],
+                [
+                  -0.02,
+                  -0.013
+                ],
+                [
+                  -0.02,
+                  0.025
+                ],
+                [
+                  -0.03,
+                  0.025
+                ]
+              ],
+              "height": 0.6,
+              "tile_m": 0.5
+            },
+            "material": "powder_coat"
+          },
+          "mount": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.065,
+                0.11,
+                0.025
+              ],
+              "bevel": 0.004,
+              "segments": 2
+            },
+            "material": "steel",
+            "sockets": {
+              "hook": {
+                "position": [
+                  0,
+                  0,
+                  0.0125
+                ]
+              }
+            }
+          },
+          "hook": {
+            "geometry": {
+              "shape": "pipe",
+              "points": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0.095
+                ],
+                [
+                  0,
+                  0.055,
+                  0.095
+                ]
+              ],
+              "radius": 0.009,
+              "wall": 0.002,
+              "bend_radius": 0.026,
+              "segments": 20
+            },
+            "material": "steel",
+            "sockets": {
+              "base": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "grip": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.014,
+              "height": 0.028,
+              "segments": 24
+            },
+            "material": "rubber"
+          },
+          "weight": {
+            "geometry": {
+              "shape": "asset",
+              "asset": "calibration_weight"
+            }
+          },
+          "badge": {
+            "geometry": {
+              "shape": "mesh",
+              "positions": [
+                [
+                  -0.018,
+                  -0.015,
+                  0
+                ],
+                [
+                  0.018,
+                  -0.015,
+                  0
+                ],
+                [
+                  0.018,
+                  0.015,
+                  0
+                ],
+                [
+                  -0.018,
+                  0.015,
+                  0
+                ]
+              ],
+              "triangles": [
+                [
+                  0,
+                  1,
+                  2
+                ],
+                [
+                  0,
+                  2,
+                  3
+                ]
+              ],
+              "uv": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1
+                ]
+              ],
+              "face_slots": [
+                "warning",
+                "neutral"
+              ]
+            },
+            "material": "steel",
+            "slots": {
+              "warning": {
+                "name": "orange",
+                "color": [
+                  0.9,
+                  0.28,
+                  0.025,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6
+              },
+              "neutral": {
+                "name": "grey",
+                "color": [
+                  0.09,
+                  0.12,
+                  0.16,
+                  1
+                ],
+                "metallic": 0,
+                "roughness": 0.6
+              }
+            }
+          }
+        },
+        "parts": [
+          {
+            "name": "rail",
+            "definition": "rail",
+            "position": [
+              0,
+              0.14,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              -90
+            ]
+          },
+          {
+            "name": "mount",
+            "definition": "mount",
+            "position": [
+              -0.23,
+              0.14,
+              0.04
+            ],
+            "repeat": {
+              "mode": "linear",
+              "count": 4,
+              "step": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "name": "hanger",
+            "definition": "hook",
+            "position": [
+              -0.23,
+              0.14,
+              0.0525
+            ],
+            "repeat": {
+              "mode": "linear",
+              "count": 4,
+              "step": [
+                0.15,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "name": "tip",
+            "definition": "grip",
+            "parent": "hanger",
+            "position": [
+              0,
+              0.06,
+              0.095
+            ]
+          },
+          {
+            "name": "hanging_weight",
+            "definition": "weight",
+            "position": [
+              -0.08,
+              0.137,
+              0.105
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "warning_badge",
+            "definition": "badge",
+            "position": [
+              0.28,
+              0.14,
+              0.054
+            ]
+          },
+          {
+            "name": "tip_b",
+            "definition": "grip",
+            "parent": "hanger_1",
+            "position": [
+              0,
+              0.06,
+              0.095
+            ]
+          },
+          {
+            "name": "tip_c",
+            "definition": "grip",
+            "parent": "hanger_2",
+            "position": [
+              0,
+              0.06,
+              0.095
+            ]
+          },
+          {
+            "name": "tip_d",
+            "definition": "grip",
+            "parent": "hanger_3",
+            "position": [
+              0,
+              0.06,
+              0.095
+            ]
+          }
+        ],
+        "checks": [
+          {
+            "kind": "aabb_clearance",
+            "a": "mount",
+            "b": "mount_1",
+            "minimum": 0.08
+          }
+        ]
+      },
+      "depends": [
+        "powder_coat",
+        "calibration_weight"
+      ]
+    },
+    {
+      "id": "mounting_plate",
+      "kind": "model.solid",
+      "params": {
+        "base": {
+          "shape": "box",
+          "size": [
+            0.28,
+            0.045,
+            0.2
+          ]
+        },
+        "operations": [
+          {
+            "operation": "difference",
+            "tool": {
+              "shape": "cylinder",
+              "radius": 0.009,
+              "height": 0.12,
+              "position": [
+                -0.105,
+                0,
+                -0.071
+              ]
+            }
+          },
+          {
+            "operation": "difference",
+            "tool": {
+              "shape": "cylinder",
+              "radius": 0.009,
+              "height": 0.12,
+              "position": [
+                -0.105,
+                0,
+                0.071
+              ]
+            }
+          },
+          {
+            "operation": "difference",
+            "tool": {
+              "shape": "cylinder",
+              "radius": 0.009,
+              "height": 0.12,
+              "position": [
+                0.105,
+                0,
+                -0.071
+              ]
+            }
+          },
+          {
+            "operation": "difference",
+            "tool": {
+              "shape": "cylinder",
+              "radius": 0.009,
+              "height": 0.12,
+              "position": [
+                0.105,
+                0,
+                0.071
+              ]
+            }
+          }
+        ],
+        "edge_finish": {
+          "kind": "chamfer",
+          "radius": 0.002,
+          "edges": "linear"
+        },
+        "material": {
+          "name": "cast_base",
+          "color": [
+            0.11,
+            0.2,
+            0.16,
+            1
+          ],
+          "metallic": 0.6,
+          "roughness": 0.47
+        },
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "bearing_block",
+      "kind": "model.solid",
+      "params": {
+        "base": {
+          "shape": "box",
+          "size": [
+            0.155,
+            0.145,
+            0.12
+          ]
+        },
+        "operations": [
+          {
+            "operation": "difference",
+            "tool": {
+              "shape": "cylinder",
+              "radius": 0.043,
+              "height": 0.2,
+              "rotation": [
+                90,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "edge_finish": {
+          "kind": "fillet",
+          "radius": 0.006,
+          "edges": "linear"
+        },
+        "material": {
+          "name": "cast_body",
+          "color": [
+            0.075,
+            0.2,
+            0.14,
+            1
+          ],
+          "metallic": 0.55,
+          "roughness": 0.4
+        },
+        "origin": "authored"
+      }
+    },
+    {
+      "id": "bearing_support",
+      "kind": "model.compose",
+      "params": {
+        "materials": {
+          "navy": {
+            "name": "anodized_navy",
+            "color": [
+              0.045,
+              0.13,
+              0.2,
+              1
+            ],
+            "metallic": 0.75,
+            "roughness": 0.28
+          },
+          "alloy": {
+            "name": "machined_aluminium",
+            "color": [
+              0.63,
+              0.67,
+              0.72,
+              1
+            ],
+            "metallic": 0.9,
+            "roughness": 0.26
+          },
+          "gold": {
+            "name": "brass",
+            "color": [
+              0.55,
+              0.3,
+              0.065,
+              1
+            ],
+            "metallic": 0.9,
+            "roughness": 0.27
+          },
+          "dark": {
+            "name": "black_polymer",
+            "color": [
+              0.022,
+              0.028,
+              0.034,
+              1
+            ],
+            "metallic": 0.05,
+            "roughness": 0.78
+          },
+          "lens": {
+            "name": "coated_optic",
+            "color": [
+              0.035,
+              0.25,
+              0.28,
+              1
+            ],
+            "metallic": 0.75,
+            "roughness": 0.14
+          },
+          "orange": {
+            "name": "safety_orange",
+            "color": [
+              0.8,
+              0.22,
+              0.025,
+              1
+            ],
+            "metallic": 0.25,
+            "roughness": 0.42
+          },
+          "feet": {
+            "name": "rubber_foot",
+            "color": [
+              0.023,
+              0.022,
+              0.021,
+              1
+            ],
+            "metallic": 0,
+            "roughness": 0.94
+          }
+        },
+        "definitions": {
+          "plate": {
+            "geometry": {
+              "shape": "asset",
+              "asset": "mounting_plate"
+            },
+            "sockets": {
+              "top": {
+                "position": [
+                  0,
+                  0.0225,
+                  0
+                ]
+              }
+            }
+          },
+          "body": {
+            "geometry": {
+              "shape": "asset",
+              "asset": "bearing_block"
+            },
+            "sockets": {
+              "bottom": {
+                "position": [
+                  0,
+                  -0.0725,
+                  0
+                ]
+              },
+              "shaft": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  90,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "sleeve": {
+            "geometry": {
+              "shape": "ring",
+              "outer_radius": 0.0428,
+              "inner_radius": 0.025,
+              "height": 0.13,
+              "segments": 64
+            },
+            "material": "gold"
+          },
+          "shaft": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.0248,
+              "height": 0.24,
+              "segments": 48
+            },
+            "material": "alloy"
+          },
+          "bolt_head": {
+            "geometry": {
+              "shape": "extrude",
+              "polygon": [
+                [
+                  0.012,
+                  0
+                ],
+                [
+                  0.006,
+                  0.010392
+                ],
+                [
+                  -0.006,
+                  0.010392
+                ],
+                [
+                  -0.012,
+                  0
+                ],
+                [
+                  -0.006,
+                  -0.010392
+                ],
+                [
+                  0.006,
+                  -0.010392
+                ]
+              ],
+              "height": 0.01
+            },
+            "material": "alloy"
+          },
+          "washer": {
+            "geometry": {
+              "shape": "ring",
+              "outer_radius": 0.016,
+              "inner_radius": 0.009,
+              "height": 0.004,
+              "segments": 32
+            },
+            "material": "dark"
+          },
+          "collar": {
+            "geometry": {
+              "shape": "ring",
+              "outer_radius": 0.036,
+              "inner_radius": 0.025,
+              "height": 0.015,
+              "segments": 48
+            },
+            "material": "alloy",
+            "slots": {
+              "top": "dark"
+            }
+          },
+          "cap": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.056,
+                0.012,
+                0.04
+              ],
+              "bevel": 0.003,
+              "segments": 2
+            },
+            "material": "orange"
+          }
+        },
+        "parts": [
+          {
+            "name": "base",
+            "definition": "plate",
+            "position": [
+              0,
+              0.0225,
+              0
+            ]
+          },
+          {
+            "name": "bearing",
+            "definition": "body",
+            "attach": {
+              "part": "base",
+              "socket": "top",
+              "own_socket": "bottom"
+            }
+          },
+          {
+            "name": "bushing",
+            "definition": "sleeve",
+            "parent": "bearing",
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "axle",
+            "definition": "shaft",
+            "parent": "bearing",
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "front_collar",
+            "definition": "collar",
+            "parent": "bearing",
+            "position": [
+              0,
+              0,
+              0.081
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "rear_collar",
+            "definition": "collar",
+            "parent": "bearing",
+            "position": [
+              0,
+              0,
+              -0.081
+            ],
+            "rotation": [
+              90,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "label",
+            "definition": "cap",
+            "parent": "bearing",
+            "position": [
+              0,
+              0.078,
+              0
+            ]
+          },
+          {
+            "name": "front_washer",
+            "definition": "washer",
+            "position": [
+              -0.105,
+              0.047,
+              0.071
+            ],
+            "repeat": {
+              "mode": "linear",
+              "count": 2,
+              "step": [
+                0.21,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "name": "front_bolt",
+            "definition": "bolt_head",
+            "position": [
+              -0.105,
+              0.054,
+              0.071
+            ],
+            "repeat": {
+              "mode": "linear",
+              "count": 2,
+              "step": [
+                0.21,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "name": "rear_washer",
+            "definition": "washer",
+            "position": [
+              -0.105,
+              0.047,
+              -0.071
+            ],
+            "repeat": {
+              "mode": "linear",
+              "count": 2,
+              "step": [
+                0.21,
+                0,
+                0
+              ]
+            }
+          },
+          {
+            "name": "rear_bolt",
+            "definition": "bolt_head",
+            "position": [
+              -0.105,
+              0.054,
+              -0.071
+            ],
+            "repeat": {
+              "mode": "linear",
+              "count": 2,
+              "step": [
+                0.21,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "checks": [
+          {
+            "kind": "socket_distance",
+            "a": [
+              "base",
+              "top"
+            ],
+            "b": [
+              "bearing",
+              "bottom"
+            ],
+            "maximum": 0
+          },
+          {
+            "kind": "aabb_clearance",
+            "a": "front_bolt",
+            "b": "front_bolt_1",
+            "minimum": 0.18
+          }
+        ]
+      },
+      "depends": [
+        "mounting_plate",
+        "bearing_block"
+      ]
+    },
+    {
+      "id": "bearing_compact",
+      "kind": "model.optimize",
+      "params": {
+        "asset": "bearing_support"
+      },
+      "depends": [
+        "bearing_support"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "assets": [
+    {"id":"ring", "kind":"vfx.mesh", "params":{"style":"ring", "radius":1.2,"width":0.24,"segments":96}},
+    {"id":"ribbon", "kind":"vfx.mesh", "params":{"style":"ribbon", "width":0.16,"points":[[-1.2,0],[-0.8,0.12],[-0.35,0.5],[0.2,0.58],[0.7,0.35],[1.2,0]]}},
+    {"id":"authored_frames", "kind":"vfx.prepare", "params":{"sources":["frame_00.png","frame_01.png","frame_02.png","frame_03.png","frame_04.png","frame_05.png","frame_06.png","frame_07.png","frame_08.png","frame_09.png","frame_10.png","frame_11.png"],"license":"AMT original synthetic fixture, CC0-1.0","size":192,"columns":4,"loop":true,"fps":12}}
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "organic_sample",
+      "kind": "model.organic",
+      "params": {
+        "seed": 7,
+        "lod_count": 1,
+        "parts": [
+          {
+            "name": "stem",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0.35,
+                0
+              ],
+              [
+                0.06,
+                0.7,
+                0.02
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.04,
+                0.035
+              ],
+              [
+                1,
+                0.009,
+                0.009
+              ]
+            ],
+            "steps": 24,
+            "sides": 16,
+            "material": "rubber"
+          },
+          {
+            "name": "blade",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.17,
+                0.13,
+                0.02
+              ],
+              [
+                0.34,
+                0.19,
+                0.04
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.006
+              ],
+              [
+                0.4,
+                0.07
+              ],
+              [
+                1,
+                0.002
+              ]
+            ],
+            "frame_reference": [
+              0,
+              0,
+              1
+            ],
+            "steps": 24,
+            "across": 4,
+            "attach": {
+              "parent": "stem"
+            },
+            "repeat": {
+              "count": 4,
+              "range": [
+                0.25,
+                0.8
+              ],
+              "scale_jitter": 0.15
+            },
+            "materials": [
+              {
+                "name": "green",
+                "color": [
+                  0.2,
+                  0.35,
+                  0.06,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "light",
+                "color": [
+                  0.34,
+                  0.48,
+                  0.12,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

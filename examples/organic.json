@@ -1,0 +1,9 @@
+{"schema":1,"assets":[
+{"id":"oak_like","kind":"model.tree","params":{"height":5,"crown":4.2,"branches":22,"leaves":40,"seed":14,"lod_count":2}},
+{"id":"conifer_like","kind":"model.tree","params":{"height":4.8,"crown":3.8,"branches":25,"leaves":48,"seed":39,"style":"conifer","lod_count":2}},
+{"id":"fern","kind":"model.fern","params":{"height":0.72,"spread":1.35,"fronds":14,"leaflets":14,"seed":3,"lod_count":2}},
+{"id":"parasol","kind":"model.fungus","params":{"height":0.26,"diameter":0.31,"segments":64,"lod_count":2}},
+{"id":"bolete","kind":"model.fungus","params":{"height":0.19,"diameter":0.23,"style":"bolete","segments":48}},
+{"id":"service_robot","kind":"character.robot","params":{"height":1.8}},
+{"id":"maintenance_robot","kind":"character.robot","params":{"height":1.45,"armor":{"name":"ivory_shell","color":[0.60,0.65,0.61,1],"metallic":0.35,"roughness":0.45},"trim":{"name":"blue_trim","color":[0.06,0.24,0.55,1],"metallic":0.35,"roughness":0.45}}}
+]}

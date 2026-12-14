@@ -1,0 +1,351 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "concrete",
+      "kind": "material.surface",
+      "params": {
+        "style": "concrete",
+        "size": 256,
+        "seed": 10,
+        "wear": 0.6,
+        "tile_m": 1
+      }
+    },
+    {
+      "id": "painted_steel",
+      "kind": "material.surface",
+      "params": {
+        "style": "painted_steel",
+        "size": 256,
+        "seed": 11,
+        "wear": 0.6,
+        "tile_m": 1
+      }
+    },
+    {
+      "id": "oak",
+      "kind": "material.surface",
+      "params": {
+        "style": "oak",
+        "size": 256,
+        "seed": 12,
+        "wear": 0.6,
+        "tile_m": 1
+      }
+    },
+    {
+      "id": "brushed_steel",
+      "kind": "material.surface",
+      "params": {
+        "style": "brushed_steel",
+        "size": 256,
+        "seed": 13,
+        "wear": 0.6,
+        "tile_m": 1
+      }
+    },
+    {
+      "id": "brick",
+      "kind": "material.surface",
+      "params": {
+        "style": "brick",
+        "size": 256,
+        "seed": 14,
+        "wear": 0.6,
+        "tile_m": 0.5
+      }
+    },
+    {
+      "id": "rubber",
+      "kind": "material.surface",
+      "params": {
+        "style": "rubber",
+        "size": 256,
+        "seed": 15,
+        "wear": 0.6,
+        "tile_m": 1
+      }
+    },
+    {
+      "id": "vent_grille",
+      "kind": "model.industrial",
+      "params": {
+        "style": "vent_grille",
+        "material": "painted_steel",
+        "accent": "brushed_steel"
+      },
+      "depends": [
+        "painted_steel",
+        "brushed_steel"
+      ],
+      "budget": {
+        "max_bytes": 1500000,
+        "max_triangles": 30000
+      }
+    },
+    {
+      "id": "control_box",
+      "kind": "model.industrial",
+      "params": {
+        "style": "control_box",
+        "material": "painted_steel",
+        "accent": "brushed_steel"
+      },
+      "depends": [
+        "painted_steel",
+        "brushed_steel"
+      ],
+      "budget": {
+        "max_bytes": 1500000,
+        "max_triangles": 30000
+      }
+    },
+    {
+      "id": "pipe_flange",
+      "kind": "model.industrial",
+      "params": {
+        "style": "pipe_flange",
+        "material": "painted_steel",
+        "accent": "brushed_steel"
+      },
+      "depends": [
+        "painted_steel",
+        "brushed_steel"
+      ],
+      "budget": {
+        "max_bytes": 1500000,
+        "max_triangles": 30000
+      }
+    },
+    {
+      "id": "tool_cabinet",
+      "kind": "model.industrial",
+      "params": {
+        "style": "tool_cabinet",
+        "material": "painted_steel",
+        "accent": "brushed_steel"
+      },
+      "depends": [
+        "painted_steel",
+        "brushed_steel"
+      ],
+      "budget": {
+        "max_bytes": 1500000,
+        "max_triangles": 30000
+      }
+    },
+    {
+      "id": "smoke",
+      "kind": "vfx.coherent",
+      "params": {
+        "kind": "smoke",
+        "size": 128,
+        "frames": 16,
+        "columns": 4,
+        "seed": 1
+      }
+    },
+    {
+      "id": "dust",
+      "kind": "vfx.coherent",
+      "params": {
+        "kind": "dust",
+        "size": 128,
+        "frames": 16,
+        "columns": 4,
+        "seed": 2
+      }
+    },
+    {
+      "id": "steam",
+      "kind": "vfx.coherent",
+      "params": {
+        "kind": "steam",
+        "size": 128,
+        "frames": 16,
+        "columns": 4,
+        "seed": 3
+      }
+    },
+    {
+      "id": "fire",
+      "kind": "vfx.coherent",
+      "params": {
+        "kind": "fire",
+        "size": 128,
+        "frames": 16,
+        "columns": 4,
+        "seed": 4
+      }
+    },
+    {
+      "id": "flash",
+      "kind": "vfx.coherent",
+      "params": {
+        "kind": "flash",
+        "size": 128,
+        "frames": 16,
+        "columns": 4,
+        "seed": 5
+      }
+    },
+    {
+      "id": "shockwave",
+      "kind": "vfx.coherent",
+      "params": {
+        "kind": "shockwave",
+        "size": 128,
+        "frames": 16,
+        "columns": 4,
+        "seed": 6
+      }
+    },
+    {
+      "id": "particle_spark",
+      "kind": "particle.atlas",
+      "params": {
+        "kind": "spark",
+        "size": 96,
+        "variants": 8,
+        "seed": 1
+      }
+    },
+    {
+      "id": "particle_ember",
+      "kind": "particle.atlas",
+      "params": {
+        "kind": "ember",
+        "size": 96,
+        "variants": 8,
+        "seed": 2
+      }
+    },
+    {
+      "id": "particle_debris",
+      "kind": "particle.atlas",
+      "params": {
+        "kind": "debris",
+        "size": 96,
+        "variants": 8,
+        "seed": 3
+      }
+    },
+    {
+      "id": "particle_dust",
+      "kind": "particle.atlas",
+      "params": {
+        "kind": "dust",
+        "size": 96,
+        "variants": 8,
+        "seed": 4
+      }
+    },
+    {
+      "id": "particle_smoke",
+      "kind": "particle.atlas",
+      "params": {
+        "kind": "smoke",
+        "size": 96,
+        "variants": 8,
+        "seed": 5
+      }
+    },
+    {
+      "id": "hit_metal",
+      "kind": "audio.layered_impact",
+      "params": {
+        "style": "metal",
+        "variants": 2,
+        "duration": 0.55,
+        "seed": 1
+      }
+    },
+    {
+      "id": "hit_wood",
+      "kind": "audio.layered_impact",
+      "params": {
+        "style": "wood",
+        "variants": 2,
+        "duration": 0.55,
+        "seed": 2
+      }
+    },
+    {
+      "id": "hit_concrete",
+      "kind": "audio.layered_impact",
+      "params": {
+        "style": "concrete",
+        "variants": 2,
+        "duration": 0.55,
+        "seed": 3
+      }
+    },
+    {
+      "id": "hit_glass",
+      "kind": "audio.layered_impact",
+      "params": {
+        "style": "glass",
+        "variants": 2,
+        "duration": 0.55,
+        "seed": 4
+      }
+    },
+    {
+      "id": "hit_rubber",
+      "kind": "audio.layered_impact",
+      "params": {
+        "style": "rubber",
+        "variants": 2,
+        "duration": 0.55,
+        "seed": 5
+      }
+    },
+    {
+      "id": "hit_gravel",
+      "kind": "audio.layered_impact",
+      "params": {
+        "style": "gravel",
+        "variants": 2,
+        "duration": 0.55,
+        "seed": 6
+      }
+    },
+    {
+      "id": "loop_fan",
+      "kind": "audio.ambience",
+      "params": {
+        "style": "fan",
+        "duration": 3,
+        "seed": 1
+      }
+    },
+    {
+      "id": "loop_motor",
+      "kind": "audio.ambience",
+      "params": {
+        "style": "motor",
+        "duration": 3,
+        "seed": 2
+      }
+    },
+    {
+      "id": "loop_steam",
+      "kind": "audio.ambience",
+      "params": {
+        "style": "steam",
+        "duration": 3,
+        "seed": 3
+      }
+    },
+    {
+      "id": "loop_fire",
+      "kind": "audio.ambience",
+      "params": {
+        "style": "fire",
+        "duration": 3,
+        "seed": 4
+      }
+    }
+  ]
+}

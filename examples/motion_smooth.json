@@ -1,0 +1,259 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "flex",
+      "kind": "model.organic",
+      "params": {
+        "origin": "authored",
+        "lod_count": 0,
+        "parts": [
+          {
+            "name": "flexure",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0.3,
+                0
+              ],
+              [
+                0,
+                0.6,
+                0
+              ],
+              [
+                0,
+                0.9,
+                0
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.065,
+                0.045
+              ],
+              [
+                0.5,
+                0.052,
+                0.04
+              ],
+              [
+                1,
+                0.035,
+                0.025
+              ]
+            ],
+            "steps": 48,
+            "sides": 24,
+            "material": {
+              "name": "elastomer",
+              "color": [
+                0.23,
+                0.47,
+                0.41,
+                1
+              ],
+              "roughness": 0.8
+            }
+          }
+        ]
+      },
+      "depends": []
+    },
+    {
+      "id": "flex_rig",
+      "kind": "rig.hierarchy",
+      "params": {
+        "asset": "flex",
+        "mode": "smooth",
+        "blend_radius": 0.14,
+        "joints": [
+          {
+            "name": "root",
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "bend",
+            "parent": "root",
+            "position": [
+              0,
+              0.3,
+              0
+            ],
+            "rotation_deg": [
+              0,
+              0,
+              12
+            ]
+          },
+          {
+            "name": "top",
+            "parent": "bend",
+            "position": [
+              0,
+              0.6,
+              0
+            ],
+            "rotation_deg": [
+              0,
+              0,
+              -12
+            ]
+          },
+          {
+            "name": "tip",
+            "parent": "top",
+            "position": [
+              0,
+              0.9,
+              0
+            ]
+          }
+        ]
+      },
+      "depends": [
+        "flex"
+      ]
+    },
+    {
+      "id": "flex_clips",
+      "kind": "animation.author",
+      "params": {
+        "asset": "flex_rig",
+        "clips": [
+          {
+            "name": "sway",
+            "tracks": [
+              {
+                "node": "bend",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  1,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    -25
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "curl",
+            "tracks": [
+              {
+                "node": "top",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  1,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    18,
+                    0,
+                    -20
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "depends": [
+        "flex_rig"
+      ]
+    },
+    {
+      "id": "flex_motion",
+      "kind": "animation.compose",
+      "params": {
+        "asset": "flex_clips",
+        "name": "sway_and_curl",
+        "duration": 2,
+        "fps": 30,
+        "layers": [
+          {
+            "clip": "sway"
+          },
+          {
+            "clip": "curl",
+            "mode": "additive",
+            "weight": 0.7
+          }
+        ],
+        "review_nodes": [
+          "bend",
+          "top",
+          "tip"
+        ],
+        "checks": [
+          {
+            "kind": "loop",
+            "node": "tip",
+            "maximum": 0.0001
+          },
+          {
+            "kind": "collapsed_triangles",
+            "maximum": 0
+          },
+          {
+            "kind": "area_ratio",
+            "maximum": 2.5
+          }
+        ],
+        "strict": true
+      },
+      "depends": [
+        "flex_clips"
+      ]
+    },
+    {
+      "id": "flex_reduced",
+      "kind": "animation.reduce",
+      "params": {
+        "asset": "flex_motion",
+        "rotation_tolerance_deg": 0.01
+      },
+      "depends": [
+        "flex_motion"
+      ]
+    }
+  ]
+}

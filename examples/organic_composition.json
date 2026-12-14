@@ -1,0 +1,1148 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "pod_surface",
+      "kind": "material.compose",
+      "params": {
+        "tile_m": 0.5,
+        "size": 256,
+        "seed": 83,
+        "fields": {
+          "grain": {
+            "kind": "noise",
+            "scale_m": 0.012
+          },
+          "mottling": {
+            "kind": "noise",
+            "scale_m": 0.09
+          }
+        },
+        "base": {
+          "surface": {
+            "color": {
+              "field": "mottling",
+              "low": [
+                0.19,
+                0.065,
+                0.018
+              ],
+              "high": [
+                0.65,
+                0.38,
+                0.16
+              ]
+            },
+            "roughness": {
+              "field": "grain",
+              "range": [
+                0.55,
+                0.85
+              ]
+            },
+            "height_mm": {
+              "field": "grain",
+              "range": [
+                0,
+                0.35
+              ]
+            }
+          }
+        },
+        "outputs": [
+          "basecolor",
+          "orm",
+          "normal",
+          "height"
+        ]
+      }
+    },
+    {
+      "id": "ribbon_algae",
+      "kind": "model.organic",
+      "params": {
+        "parts": [
+          {
+            "name": "stipe",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.04,
+                0.5,
+                0.04
+              ],
+              [
+                -0.08,
+                1.05,
+                0.1
+              ],
+              [
+                0.12,
+                1.65,
+                -0.03
+              ],
+              [
+                0.22,
+                2,
+                0.1
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.047,
+                0.045
+              ],
+              [
+                0.4,
+                0.035,
+                0.03
+              ],
+              [
+                0.8,
+                0.021,
+                0.022
+              ],
+              [
+                1,
+                0.009,
+                0.009
+              ]
+            ],
+            "steps": 48,
+            "sides": 20,
+            "material": {
+              "name": "stipe",
+              "color": [
+                0.12,
+                0.19,
+                0.035,
+                1
+              ],
+              "roughness": 0.8,
+              "metallic": 0
+            }
+          },
+          {
+            "name": "frond",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.19,
+                0.18,
+                0.03
+              ],
+              [
+                0.46,
+                0.3,
+                0.12
+              ],
+              [
+                0.73,
+                0.22,
+                0.21
+              ],
+              [
+                0.91,
+                0.12,
+                0.17
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.009
+              ],
+              [
+                0.16,
+                0.11
+              ],
+              [
+                0.4,
+                0.15
+              ],
+              [
+                0.75,
+                0.09
+              ],
+              [
+                1,
+                0.002
+              ]
+            ],
+            "frame_reference": [
+              0,
+              0,
+              1
+            ],
+            "steps": 48,
+            "across": 8,
+            "camber": 0.23,
+            "edge_wave": {
+              "amplitude": 0.16,
+              "cycles": 4
+            },
+            "attach": {
+              "parent": "stipe",
+              "angle": 20,
+              "surface_fraction": 0.65
+            },
+            "repeat": {
+              "count": 12,
+              "range": [
+                0.18,
+                0.92
+              ],
+              "angle_step": 137.5,
+              "angle_jitter": 14,
+              "scale_jitter": 0.28
+            },
+            "materials": [
+              {
+                "name": "olive",
+                "color": [
+                  0.23,
+                  0.36,
+                  0.065,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "young",
+                "color": [
+                  0.36,
+                  0.46,
+                  0.095,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "dark",
+                "color": [
+                  0.15,
+                  0.26,
+                  0.055,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "gold",
+                "color": [
+                  0.43,
+                  0.39,
+                  0.07,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              }
+            ]
+          }
+        ],
+        "seed": 76,
+        "lod_count": 2,
+        "origin": "ground"
+      }
+    },
+    {
+      "id": "fluted_pod",
+      "kind": "model.organic",
+      "params": {
+        "parts": [
+          {
+            "name": "pod",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.025,
+                0.18,
+                0
+              ],
+              [
+                0.065,
+                0.42,
+                0.015
+              ],
+              [
+                0.12,
+                0.64,
+                0.035
+              ],
+              [
+                0.15,
+                0.85,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.025,
+                0.025
+              ],
+              [
+                0.18,
+                0.14,
+                0.12
+              ],
+              [
+                0.46,
+                0.19,
+                0.16
+              ],
+              [
+                0.73,
+                0.14,
+                0.11
+              ],
+              [
+                1,
+                0.018,
+                0.018
+              ]
+            ],
+            "steps": 64,
+            "sides": 96,
+            "ridges": {
+              "count": 12,
+              "depth": 0.18,
+              "twist_turns": 0.12,
+              "end_fade": 0.18
+            },
+            "material": "pod_surface"
+          },
+          {
+            "name": "stem",
+            "kind": "sweep",
+            "path": [
+              [
+                0.15,
+                0.85,
+                0.05
+              ],
+              [
+                0.16,
+                0.93,
+                0.05
+              ],
+              [
+                0.21,
+                1.03,
+                0.03
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.016,
+                0.016
+              ],
+              [
+                1,
+                0.008,
+                0.008
+              ]
+            ],
+            "steps": 20,
+            "sides": 12,
+            "material": {
+              "name": "stem",
+              "color": [
+                0.19,
+                0.13,
+                0.035,
+                1
+              ],
+              "roughness": 0.8,
+              "metallic": 0
+            }
+          }
+        ],
+        "seed": 76,
+        "lod_count": 2,
+        "origin": "ground"
+      },
+      "depends": [
+        "pod_surface"
+      ]
+    },
+    {
+      "id": "branching_growth",
+      "kind": "model.organic",
+      "params": {
+        "parts": [
+          {
+            "name": "axis",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0.25,
+                0
+              ],
+              [
+                0.05,
+                0.5,
+                0
+              ],
+              [
+                0.02,
+                0.82,
+                0.04
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.09,
+                0.08
+              ],
+              [
+                0.5,
+                0.065,
+                0.058
+              ],
+              [
+                1,
+                0.03,
+                0.028
+              ]
+            ],
+            "steps": 32,
+            "sides": 20,
+            "material": {
+              "name": "base",
+              "color": [
+                0.38,
+                0.12,
+                0.11,
+                1
+              ],
+              "roughness": 0.8,
+              "metallic": 0
+            }
+          },
+          {
+            "name": "branch",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.11,
+                0.12,
+                0
+              ],
+              [
+                0.26,
+                0.28,
+                0.04
+              ],
+              [
+                0.28,
+                0.51,
+                0.08
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.038,
+                0.033
+              ],
+              [
+                0.5,
+                0.026,
+                0.022
+              ],
+              [
+                1,
+                0.012,
+                0.011
+              ]
+            ],
+            "frame_reference": [
+              0,
+              0,
+              1
+            ],
+            "steps": 32,
+            "sides": 16,
+            "attach": {
+              "parent": "axis",
+              "surface_fraction": 0.55
+            },
+            "repeat": {
+              "count": 7,
+              "range": [
+                0.13,
+                0.86
+              ],
+              "angle_step": 137.5,
+              "angle_jitter": 9,
+              "scale_jitter": 0.2
+            },
+            "materials": [
+              {
+                "name": "salmon",
+                "color": [
+                  0.67,
+                  0.22,
+                  0.17,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "pink",
+                "color": [
+                  0.62,
+                  0.27,
+                  0.25,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "orange",
+                "color": [
+                  0.73,
+                  0.32,
+                  0.13,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              }
+            ]
+          },
+          {
+            "name": "fork0",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.07,
+                0.08,
+                0
+              ],
+              [
+                0.16,
+                0.15,
+                0.02
+              ],
+              [
+                0.18,
+                0.26,
+                0.04
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.015,
+                0.013
+              ],
+              [
+                1,
+                0.007,
+                0.006
+              ]
+            ],
+            "frame_reference": [
+              0,
+              0,
+              1
+            ],
+            "steps": 24,
+            "sides": 12,
+            "attach": {
+              "parent": "branch_000",
+              "surface_fraction": 0.55
+            },
+            "repeat": {
+              "count": 3,
+              "range": [
+                0.35,
+                0.8
+              ],
+              "angle_step": 137.5,
+              "angle_jitter": 10,
+              "scale_jitter": 0.15
+            },
+            "materials": [
+              {
+                "name": "tip",
+                "color": [
+                  0.87,
+                  0.41,
+                  0.29,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "tip_light",
+                "color": [
+                  0.84,
+                  0.5,
+                  0.4,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              }
+            ]
+          },
+          {
+            "name": "fork1",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.07,
+                0.08,
+                0
+              ],
+              [
+                0.16,
+                0.15,
+                0.02
+              ],
+              [
+                0.18,
+                0.26,
+                0.04
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.015,
+                0.013
+              ],
+              [
+                1,
+                0.007,
+                0.006
+              ]
+            ],
+            "frame_reference": [
+              0,
+              0,
+              1
+            ],
+            "steps": 24,
+            "sides": 12,
+            "attach": {
+              "parent": "branch_001",
+              "surface_fraction": 0.55
+            },
+            "repeat": {
+              "count": 3,
+              "range": [
+                0.35,
+                0.8
+              ],
+              "angle_step": 137.5,
+              "angle_jitter": 10,
+              "scale_jitter": 0.15
+            },
+            "materials": [
+              {
+                "name": "tip",
+                "color": [
+                  0.87,
+                  0.41,
+                  0.29,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "tip_light",
+                "color": [
+                  0.84,
+                  0.5,
+                  0.4,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              }
+            ]
+          },
+          {
+            "name": "fork2",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.07,
+                0.08,
+                0
+              ],
+              [
+                0.16,
+                0.15,
+                0.02
+              ],
+              [
+                0.18,
+                0.26,
+                0.04
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.015,
+                0.013
+              ],
+              [
+                1,
+                0.007,
+                0.006
+              ]
+            ],
+            "frame_reference": [
+              0,
+              0,
+              1
+            ],
+            "steps": 24,
+            "sides": 12,
+            "attach": {
+              "parent": "branch_002",
+              "surface_fraction": 0.55
+            },
+            "repeat": {
+              "count": 3,
+              "range": [
+                0.35,
+                0.8
+              ],
+              "angle_step": 137.5,
+              "angle_jitter": 10,
+              "scale_jitter": 0.15
+            },
+            "materials": [
+              {
+                "name": "tip",
+                "color": [
+                  0.87,
+                  0.41,
+                  0.29,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "tip_light",
+                "color": [
+                  0.84,
+                  0.5,
+                  0.4,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              }
+            ]
+          },
+          {
+            "name": "fork3",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.07,
+                0.08,
+                0
+              ],
+              [
+                0.16,
+                0.15,
+                0.02
+              ],
+              [
+                0.18,
+                0.26,
+                0.04
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.015,
+                0.013
+              ],
+              [
+                1,
+                0.007,
+                0.006
+              ]
+            ],
+            "frame_reference": [
+              0,
+              0,
+              1
+            ],
+            "steps": 24,
+            "sides": 12,
+            "attach": {
+              "parent": "branch_003",
+              "surface_fraction": 0.55
+            },
+            "repeat": {
+              "count": 3,
+              "range": [
+                0.35,
+                0.8
+              ],
+              "angle_step": 137.5,
+              "angle_jitter": 10,
+              "scale_jitter": 0.15
+            },
+            "materials": [
+              {
+                "name": "tip",
+                "color": [
+                  0.87,
+                  0.41,
+                  0.29,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "tip_light",
+                "color": [
+                  0.84,
+                  0.5,
+                  0.4,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              }
+            ]
+          },
+          {
+            "name": "fork4",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.07,
+                0.08,
+                0
+              ],
+              [
+                0.16,
+                0.15,
+                0.02
+              ],
+              [
+                0.18,
+                0.26,
+                0.04
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.015,
+                0.013
+              ],
+              [
+                1,
+                0.007,
+                0.006
+              ]
+            ],
+            "frame_reference": [
+              0,
+              0,
+              1
+            ],
+            "steps": 24,
+            "sides": 12,
+            "attach": {
+              "parent": "branch_004",
+              "surface_fraction": 0.55
+            },
+            "repeat": {
+              "count": 3,
+              "range": [
+                0.35,
+                0.8
+              ],
+              "angle_step": 137.5,
+              "angle_jitter": 10,
+              "scale_jitter": 0.15
+            },
+            "materials": [
+              {
+                "name": "tip",
+                "color": [
+                  0.87,
+                  0.41,
+                  0.29,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "tip_light",
+                "color": [
+                  0.84,
+                  0.5,
+                  0.4,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              }
+            ]
+          },
+          {
+            "name": "fork5",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.07,
+                0.08,
+                0
+              ],
+              [
+                0.16,
+                0.15,
+                0.02
+              ],
+              [
+                0.18,
+                0.26,
+                0.04
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.015,
+                0.013
+              ],
+              [
+                1,
+                0.007,
+                0.006
+              ]
+            ],
+            "frame_reference": [
+              0,
+              0,
+              1
+            ],
+            "steps": 24,
+            "sides": 12,
+            "attach": {
+              "parent": "branch_005",
+              "surface_fraction": 0.55
+            },
+            "repeat": {
+              "count": 3,
+              "range": [
+                0.35,
+                0.8
+              ],
+              "angle_step": 137.5,
+              "angle_jitter": 10,
+              "scale_jitter": 0.15
+            },
+            "materials": [
+              {
+                "name": "tip",
+                "color": [
+                  0.87,
+                  0.41,
+                  0.29,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "tip_light",
+                "color": [
+                  0.84,
+                  0.5,
+                  0.4,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              }
+            ]
+          },
+          {
+            "name": "fork6",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.07,
+                0.08,
+                0
+              ],
+              [
+                0.16,
+                0.15,
+                0.02
+              ],
+              [
+                0.18,
+                0.26,
+                0.04
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.015,
+                0.013
+              ],
+              [
+                1,
+                0.007,
+                0.006
+              ]
+            ],
+            "frame_reference": [
+              0,
+              0,
+              1
+            ],
+            "steps": 24,
+            "sides": 12,
+            "attach": {
+              "parent": "branch_006",
+              "surface_fraction": 0.55
+            },
+            "repeat": {
+              "count": 3,
+              "range": [
+                0.35,
+                0.8
+              ],
+              "angle_step": 137.5,
+              "angle_jitter": 10,
+              "scale_jitter": 0.15
+            },
+            "materials": [
+              {
+                "name": "tip",
+                "color": [
+                  0.87,
+                  0.41,
+                  0.29,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              },
+              {
+                "name": "tip_light",
+                "color": [
+                  0.84,
+                  0.5,
+                  0.4,
+                  1
+                ],
+                "roughness": 0.8,
+                "metallic": 0
+              }
+            ]
+          }
+        ],
+        "seed": 76,
+        "lod_count": 2,
+        "origin": "ground"
+      }
+    },
+    {
+      "id": "growth_compact",
+      "kind": "model.optimize",
+      "depends": [
+        "branching_growth"
+      ],
+      "params": {
+        "asset": "branching_growth"
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "rusted_steel",
+      "kind": "material.detail",
+      "params": {
+        "style": "rusted_steel",
+        "size": 256,
+        "tile_m": 0.85,
+        "seed": 13,
+        "cells": 6
+      }
+    },
+    {
+      "id": "plaster",
+      "kind": "material.detail",
+      "params": {
+        "style": "plaster",
+        "size": 256,
+        "tile_m": 0.85,
+        "seed": 13,
+        "cells": 6
+      }
+    },
+    {
+      "id": "asphalt",
+      "kind": "material.detail",
+      "params": {
+        "style": "asphalt",
+        "size": 256,
+        "tile_m": 0.85,
+        "seed": 13,
+        "cells": 6
+      }
+    },
+    {
+      "id": "cobblestone",
+      "kind": "material.detail",
+      "params": {
+        "style": "cobblestone",
+        "size": 256,
+        "tile_m": 0.85,
+        "seed": 13,
+        "cells": 6
+      }
+    },
+    {
+      "id": "ceramic_tiles",
+      "kind": "material.detail",
+      "params": {
+        "style": "ceramic_tiles",
+        "size": 256,
+        "tile_m": 0.85,
+        "seed": 13,
+        "cells": 6
+      }
+    },
+    {
+      "id": "wood_planks",
+      "kind": "material.detail",
+      "params": {
+        "style": "wood_planks",
+        "size": 256,
+        "tile_m": 0.85,
+        "seed": 13,
+        "cells": 6
+      }
+    },
+    {
+      "id": "slate",
+      "kind": "material.detail",
+      "params": {
+        "style": "slate",
+        "size": 256,
+        "tile_m": 0.85,
+        "seed": 13,
+        "cells": 6
+      }
+    },
+    {
+      "id": "painted_metal",
+      "kind": "material.detail",
+      "params": {
+        "style": "painted_metal",
+        "size": 256,
+        "tile_m": 0.85,
+        "seed": 13,
+        "cells": 6
+      }
+    }
+  ]
+}

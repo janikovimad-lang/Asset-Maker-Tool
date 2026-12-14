@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "tone",
+      "kind": "audio.compose",
+      "params": {
+        "duration": 1.0,
+        "layers": [
+          {
+            "name": "fundamental",
+            "type": "harmonic",
+            "design": {
+              "frequency_hz": 440,
+              "partials": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  0.2
+                ]
+              ]
+            },
+            "gain_db": -6
+          },
+          {
+            "name": "contact",
+            "type": "modal",
+            "design": {
+              "material": "wood"
+            },
+            "duration": 0.2,
+            "gain_db": -12
+          }
+        ],
+        "seed": 26,
+        "master": {
+          "target_lufs": -23
+        }
+      }
+    },
+    {
+      "id": "tone_master",
+      "kind": "audio.loudness",
+      "depends": [
+        "tone"
+      ],
+      "params": {
+        "source": {
+          "asset": "tone",
+          "take": 1
+        },
+        "master": {
+          "target_lufs": -25,
+          "peak_db": -2,
+          "bits": 24
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "bare_steel",
+      "kind": "material.detail",
+      "params": {
+        "style": "rusted_steel",
+        "size": 256,
+        "tile_m": 1,
+        "seed": 21
+      }
+    },
+    {
+      "id": "paint",
+      "kind": "material.detail",
+      "params": {
+        "style": "painted_metal",
+        "size": 256,
+        "tile_m": 1,
+        "seed": 22,
+        "color": [
+          0.09,
+          0.28,
+          0.32
+        ]
+      }
+    },
+    {
+      "id": "weathered",
+      "kind": "material.layered",
+      "depends": [
+        "bare_steel",
+        "paint"
+      ],
+      "params": {
+        "base": "paint",
+        "layers": [
+          {
+            "material": "bare_steel",
+            "mask": {
+              "kind": "noise",
+              "coverage": 0.22,
+              "seed": 9,
+              "scale": 12,
+              "softness": 0.15
+            }
+          }
+        ],
+        "tile_m": 1,
+        "size": 256
+      }
+    },
+    {
+      "id": "cabinet",
+      "kind": "model.industrial",
+      "params": {
+        "style": "control_box",
+        "material": "weathered",
+        "origin": "ground",
+        "size": [
+          0.65,
+          0.85,
+          0.25
+        ]
+      },
+      "depends": [
+        "weathered"
+      ],
+      "budget": {
+        "max_bytes": 1500000,
+        "max_triangles": 15000
+      }
+    },
+    {
+      "id": "housing",
+      "kind": "model.optimize",
+      "params": {
+        "asset": "cabinet"
+      },
+      "depends": [
+        "cabinet"
+      ],
+      "budget": {
+        "max_bytes": 1500000,
+        "max_triangles": 15000
+      }
+    },
+    {
+      "id": "robot",
+      "kind": "character.robot",
+      "params": {
+        "height": 1.8
+      }
+    },
+    {
+      "id": "rigged",
+      "kind": "rig.robot",
+      "depends": [
+        "robot"
+      ],
+      "params": {
+        "asset": "robot"
+      }
+    },
+    {
+      "id": "animated",
+      "kind": "animation.author",
+      "depends": [
+        "rigged"
+      ],
+      "params": {
+        "asset": "rigged",
+        "clips": [
+          {
+            "name": "wave",
+            "tracks": [
+              {
+                "node": "rig_right_shoulder",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  0.5,
+                  1.5,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    135
+                  ],
+                  [
+                    0,
+                    0,
+                    135
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              {
+                "node": "rig_right_elbow",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  0.5,
+                  0.75,
+                  1,
+                  1.25,
+                  1.5,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    25
+                  ],
+                  [
+                    0,
+                    0,
+                    65
+                  ],
+                  [
+                    0,
+                    0,
+                    25
+                  ],
+                  [
+                    0,
+                    0,
+                    65
+                  ],
+                  [
+                    0,
+                    0,
+                    25
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              {
+                "node": "rig_head",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  1,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    15,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "idle",
+            "tracks": [
+              {
+                "node": "rig_torso",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  1,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "final_robot",
+      "kind": "model.optimize",
+      "depends": [
+        "animated"
+      ],
+      "params": {
+        "asset": "animated"
+      }
+    },
+    {
+      "id": "arc",
+      "kind": "vfx.electric",
+      "params": {
+        "size": 128,
+        "frames": 8
+      }
+    },
+    {
+      "id": "smoke",
+      "kind": "vfx.volume",
+      "params": {
+        "kind": "smoke",
+        "grid": 32,
+        "size": 96,
+        "frames": 8,
+        "columns": 4,
+        "substeps": 3,
+        "duration": 1.4
+      }
+    },
+    {
+      "id": "sparks",
+      "kind": "particle.detail",
+      "params": {
+        "kind": "spark",
+        "size": 64,
+        "variants": 4
+      }
+    },
+    {
+      "id": "impact",
+      "kind": "audio.event",
+      "params": {
+        "style": "impact",
+        "material": "steel",
+        "variants": 2,
+        "duration": 0.4
+      }
+    },
+    {
+      "id": "motor",
+      "kind": "audio.machine",
+      "params": {
+        "style": "motor",
+        "mode": "loop",
+        "duration": 1.5
+      }
+    },
+    {
+      "id": "machine_hit",
+      "kind": "audio.mix",
+      "depends": [
+        "impact",
+        "motor"
+      ],
+      "params": {
+        "layers": [
+          {
+            "source": {
+              "asset": "motor",
+              "take": 1
+            },
+            "gain_db": -10
+          },
+          {
+            "source": {
+              "asset": "impact",
+              "take": 1
+            },
+            "offset_s": 0.35
+          }
+        ],
+        "master": {
+          "bits": 24,
+          "peak_db": -2
+        }
+      }
+    }
+  ]
+}

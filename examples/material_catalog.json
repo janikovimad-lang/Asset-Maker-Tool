@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "surface_demo",
+      "kind": "material.compose",
+      "params": {
+        "tile_m": 0.32,
+        "size": 128,
+        "seed": 3,
+        "fields": {
+          "macro": {
+            "kind": "noise",
+            "scale_m": 0.08
+          },
+          "fine": {
+            "kind": "noise",
+            "scale_m": 0.02
+          },
+          "wear": {
+            "kind": "remap",
+            "field": "macro",
+            "input": [
+              0.64,
+              0.94
+            ]
+          }
+        },
+        "base": {
+          "surface": {
+            "color": {
+              "field": "macro",
+              "low": [
+                0.13,
+                0.26,
+                0.34
+              ],
+              "high": [
+                0.25,
+                0.45,
+                0.52
+              ]
+            },
+            "roughness": 0.32,
+            "metallic": 0,
+            "height_mm": {
+              "field": "fine",
+              "range": [
+                -0.08,
+                0.08
+              ]
+            }
+          }
+        },
+        "layers": [
+          {
+            "mask": "wear",
+            "surface": {
+              "color": [
+                0.5,
+                0.51,
+                0.48
+              ],
+              "metallic": 0.9,
+              "roughness": 0.4,
+              "height_mm": -0.12
+            }
+          }
+        ],
+        "outputs": [
+          "basecolor",
+          "orm",
+          "normal",
+          "height",
+          "roughness",
+          "metallic",
+          "ao"
+        ]
+      }
+    },
+    {
+      "id": "surface_small",
+      "kind": "material.optimize",
+      "params": {
+        "material": "surface_demo",
+        "max_size": 64
+      },
+      "depends": [
+        "surface_demo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "rock": {
+    "asset": "small--body--mesh",
+    "roles": [
+      "model"
+    ]
+  },
+  "smoke": {
+    "asset": "small--burst",
+    "roles": [
+      "beauty"
+    ]
+  },
+  "surface": {
+    "asset": "surface",
+    "roles": [
+      "basecolor",
+      "normal",
+      "orm"
+    ]
+  },
+  "sound": {
+    "asset": "small--sound",
+    "roles": [
+      "take_1",
+      "take_2"
+    ]
+  }
+}

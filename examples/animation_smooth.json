@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "hose",
+      "kind": "rig.bind",
+      "params": {
+        "source": "hose.glb",
+        "license": "original synthetic AMT fixture",
+        "mode": "smooth",
+        "blend_radius": 0.22,
+        "joints": [
+          {
+            "name": "base",
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "mid",
+            "parent": "base",
+            "position": [
+              0,
+              0.7,
+              0
+            ]
+          },
+          {
+            "name": "tip",
+            "parent": "mid",
+            "position": [
+              0,
+              1.4,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bend",
+      "kind": "animation.author",
+      "depends": [
+        "hose"
+      ],
+      "params": {
+        "asset": "hose",
+        "clips": [
+          {
+            "name": "bend",
+            "tracks": [
+              {
+                "node": "mid",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  1,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    -45
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

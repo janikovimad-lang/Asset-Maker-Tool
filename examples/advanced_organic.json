@@ -1,0 +1,3170 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "canopy_components",
+      "kind": "model.organic",
+      "params": {
+        "origin": "authored",
+        "seed": 112,
+        "lod_count": 1,
+        "parts": [
+          {
+            "name": "stem",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.025,
+                0.43,
+                -0.035
+              ],
+              [
+                -0.045,
+                0.92,
+                0.035
+              ],
+              [
+                0.015,
+                1.37,
+                0.05
+              ],
+              [
+                0.06,
+                1.76,
+                0.01
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.105,
+                0.089
+              ],
+              [
+                0.4,
+                0.081,
+                0.071
+              ],
+              [
+                0.77,
+                0.057,
+                0.052
+              ],
+              [
+                1,
+                0.035,
+                0.034
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "steps": 48,
+            "sides": 32
+          },
+          {
+            "name": "branch_0",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.3,
+              "angle": 10,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_1",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.45,
+              "angle": 145,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_2",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.58,
+              "angle": 265,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_3",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.72,
+              "angle": 72,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_4",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.79,
+              "angle": 192,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "blade_0",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_0",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_1",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_1",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_2",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_2",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_3",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_3",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_4",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_4",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          }
+        ],
+        "budget": {
+          "max_parts": 400,
+          "max_triangles": 300000,
+          "max_vertices": 280000
+        }
+      }
+    },
+    {
+      "id": "canopy_instanced",
+      "kind": "model.organic",
+      "params": {
+        "origin": "authored",
+        "seed": 112,
+        "lod_count": 1,
+        "parts": [
+          {
+            "name": "stem",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.025,
+                0.43,
+                -0.035
+              ],
+              [
+                -0.045,
+                0.92,
+                0.035
+              ],
+              [
+                0.015,
+                1.37,
+                0.05
+              ],
+              [
+                0.06,
+                1.76,
+                0.01
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.105,
+                0.089
+              ],
+              [
+                0.4,
+                0.081,
+                0.071
+              ],
+              [
+                0.77,
+                0.057,
+                0.052
+              ],
+              [
+                1,
+                0.035,
+                0.034
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "steps": 48,
+            "sides": 32
+          },
+          {
+            "name": "branch_0",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.3,
+              "angle": 10,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_1",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.45,
+              "angle": 145,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_2",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.58,
+              "angle": 265,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_3",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.72,
+              "angle": 72,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_4",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.79,
+              "angle": 192,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "blade_0",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_0",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_1",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_1",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_2",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_2",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_3",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_3",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_4",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_4",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          }
+        ],
+        "budget": {
+          "max_parts": 400,
+          "max_triangles": 300000,
+          "max_vertices": 280000
+        },
+        "instance_repeats": true
+      }
+    },
+    {
+      "id": "canopy_fused",
+      "kind": "model.organic",
+      "params": {
+        "origin": "authored",
+        "seed": 112,
+        "lod_count": 1,
+        "parts": [
+          {
+            "name": "stem",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.025,
+                0.43,
+                -0.035
+              ],
+              [
+                -0.045,
+                0.92,
+                0.035
+              ],
+              [
+                0.015,
+                1.37,
+                0.05
+              ],
+              [
+                0.06,
+                1.76,
+                0.01
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.105,
+                0.089
+              ],
+              [
+                0.4,
+                0.081,
+                0.071
+              ],
+              [
+                0.77,
+                0.057,
+                0.052
+              ],
+              [
+                1,
+                0.035,
+                0.034
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "steps": 48,
+            "sides": 32
+          },
+          {
+            "name": "branch_0",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.3,
+              "angle": 10,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_1",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.45,
+              "angle": 145,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_2",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.58,
+              "angle": 265,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_3",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.72,
+              "angle": 72,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "branch_4",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.145,
+                0.1,
+                0
+              ],
+              [
+                0.32,
+                0.19,
+                0.012
+              ],
+              [
+                0.52,
+                0.4,
+                -0.021
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.068,
+                0.054
+              ],
+              [
+                0.49,
+                0.045,
+                0.039
+              ],
+              [
+                1,
+                0.031,
+                0.028
+              ]
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "attach": {
+              "parent": "stem",
+              "t": 0.79,
+              "angle": 192,
+              "surface_fraction": 0.46
+            },
+            "steps": 28,
+            "sides": 20
+          },
+          {
+            "name": "blade_0",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_0",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_1",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_1",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_2",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_2",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_3",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_3",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          },
+          {
+            "name": "blade_4",
+            "kind": "ribbon",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0.06,
+                0.047,
+                0.015
+              ],
+              [
+                0.12,
+                0.083,
+                0.05
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.0034
+              ],
+              [
+                0.42,
+                0.023
+              ],
+              [
+                0.7,
+                0.022
+              ],
+              [
+                1,
+                0.0016
+              ]
+            ],
+            "materials": [
+              {
+                "name": "Deep fern",
+                "color": [
+                  0.043,
+                  0.21,
+                  0.091,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "Celadon",
+                "color": [
+                  0.092,
+                  0.32,
+                  0.147,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              },
+              {
+                "name": "New growth",
+                "color": [
+                  0.22,
+                  0.39,
+                  0.118,
+                  1
+                ],
+                "roughness": 0.7,
+                "metallic": 0
+              }
+            ],
+            "steps": 8,
+            "across": 3,
+            "camber": 0.38,
+            "attach": {
+              "parent": "branch_4",
+              "angle": 20,
+              "surface_fraction": 0.83
+            },
+            "repeat": {
+              "count": 60,
+              "range": [
+                0.18,
+                0.99
+              ],
+              "angle_step": 137.508,
+              "angle_jitter": 17,
+              "scale_jitter": 0.24
+            }
+          }
+        ],
+        "budget": {
+          "max_parts": 400,
+          "max_triangles": 300000,
+          "max_vertices": 280000
+        },
+        "instance_repeats": true,
+        "fusion": [
+          {
+            "name": "canopy_wood",
+            "parts": [
+              "stem",
+              "branch_0",
+              "branch_1",
+              "branch_2",
+              "branch_3",
+              "branch_4"
+            ],
+            "material": {
+              "name": "Warm redwood",
+              "color": [
+                0.19,
+                0.075,
+                0.037,
+                1
+              ],
+              "roughness": 0.82,
+              "metallic": 0
+            },
+            "voxel_m": 0.0062,
+            "smooth_steps": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "flex_fused",
+      "kind": "model.organic",
+      "params": {
+        "origin": "authored",
+        "parts": [
+          {
+            "name": "soft_main",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0.12,
+                0
+              ],
+              [
+                0.012,
+                0.35,
+                0.006
+              ],
+              [
+                -0.022,
+                0.7,
+                0.02
+              ],
+              [
+                0.085,
+                0.99,
+                0.015
+              ],
+              [
+                0.22,
+                1.19,
+                0.023
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.108,
+                0.103
+              ],
+              [
+                0.38,
+                0.127,
+                0.097
+              ],
+              [
+                0.73,
+                0.085,
+                0.068
+              ],
+              [
+                1,
+                0.059,
+                0.044
+              ]
+            ],
+            "material": {
+              "name": "Soft blue-green polymer",
+              "color": [
+                0.038,
+                0.222,
+                0.24,
+                1
+              ],
+              "roughness": 0.42,
+              "metallic": 0.12
+            },
+            "steps": 42,
+            "sides": 32
+          },
+          {
+            "name": "soft_fork",
+            "kind": "sweep",
+            "path": [
+              [
+                0.018,
+                0.5,
+                0.002
+              ],
+              [
+                0.17,
+                0.6,
+                0.015
+              ],
+              [
+                0.33,
+                0.68,
+                0.069
+              ],
+              [
+                0.49,
+                0.83,
+                0.115
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.091,
+                0.073
+              ],
+              [
+                0.55,
+                0.069,
+                0.056
+              ],
+              [
+                1,
+                0.043,
+                0.039
+              ]
+            ],
+            "material": {
+              "name": "Soft blue-green polymer",
+              "color": [
+                0.038,
+                0.222,
+                0.24,
+                1
+              ],
+              "roughness": 0.42,
+              "metallic": 0.12
+            },
+            "steps": 30,
+            "sides": 24
+          },
+          {
+            "name": "soft_lobed",
+            "kind": "sweep",
+            "path": [
+              [
+                0.01,
+                0.31,
+                -0.004
+              ],
+              [
+                -0.138,
+                0.39,
+                -0.017
+              ],
+              [
+                -0.245,
+                0.49,
+                -0.007
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.078,
+                0.062
+              ],
+              [
+                0.47,
+                0.062,
+                0.047
+              ],
+              [
+                1,
+                0.037,
+                0.036
+              ]
+            ],
+            "material": {
+              "name": "Soft blue-green polymer",
+              "color": [
+                0.038,
+                0.222,
+                0.24,
+                1
+              ],
+              "roughness": 0.42,
+              "metallic": 0.12
+            },
+            "steps": 26,
+            "sides": 24
+          },
+          {
+            "name": "base_shell",
+            "kind": "sweep",
+            "path": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0.068,
+                0
+              ],
+              [
+                0,
+                0.105,
+                0
+              ],
+              [
+                0,
+                0.179,
+                0
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.138,
+                0.129
+              ],
+              [
+                0.18,
+                0.152,
+                0.143
+              ],
+              [
+                0.79,
+                0.139,
+                0.129
+              ],
+              [
+                1,
+                0.113,
+                0.108
+              ]
+            ],
+            "material": {
+              "name": "Seal",
+              "color": [
+                0.044,
+                0.053,
+                0.058,
+                1
+              ],
+              "roughness": 0.66,
+              "metallic": 0.25
+            },
+            "steps": 20,
+            "sides": 44
+          },
+          {
+            "name": "crown",
+            "kind": "sweep",
+            "path": [
+              [
+                0.17,
+                1.107,
+                0.023
+              ],
+              [
+                0.211,
+                1.181,
+                0.023
+              ],
+              [
+                0.238,
+                1.224,
+                0.023
+              ]
+            ],
+            "profile": [
+              [
+                0,
+                0.056,
+                0.049
+              ],
+              [
+                0.53,
+                0.066,
+                0.059
+              ],
+              [
+                1,
+                0.053,
+                0.05
+              ]
+            ],
+            "material": {
+              "name": "Bronze guard",
+              "color": [
+                0.57,
+                0.28,
+                0.085,
+                1
+              ],
+              "roughness": 0.31,
+              "metallic": 0.72
+            },
+            "steps": 16,
+            "sides": 32
+          }
+        ],
+        "fusion": [
+          {
+            "name": "elastic_body",
+            "parts": [
+              "soft_main",
+              "soft_fork",
+              "soft_lobed"
+            ],
+            "voxel_m": 0.0078,
+            "smooth_steps": 3,
+            "material": {
+              "name": "Soft blue-green polymer",
+              "color": [
+                0.038,
+                0.222,
+                0.24,
+                1
+              ],
+              "roughness": 0.42,
+              "metallic": 0.12
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "flex_rig",
+      "kind": "rig.hierarchy",
+      "depends": [
+        "flex_fused"
+      ],
+      "params": {
+        "asset": "flex_fused",
+        "mode": "hybrid",
+        "mapping": {
+          "base_shell": "root",
+          "crown": "tip"
+        },
+        "smooth_overrides": {
+          "elastic_body": {
+            "joints": [
+              "root",
+              "mid",
+              "bend",
+              "tip",
+              "fork"
+            ],
+            "radius_m": 0.145
+          }
+        },
+        "joints": [
+          {
+            "name": "root",
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "name": "mid",
+            "parent": "root",
+            "position": [
+              0,
+              0.3,
+              0
+            ]
+          },
+          {
+            "name": "bend",
+            "parent": "mid",
+            "position": [
+              0.014,
+              0.66,
+              0.01
+            ]
+          },
+          {
+            "name": "tip",
+            "parent": "bend",
+            "position": [
+              0.144,
+              1.06,
+              0.02
+            ]
+          },
+          {
+            "name": "fork",
+            "parent": "mid",
+            "position": [
+              0.246,
+              0.635,
+              0.045
+            ]
+          }
+        ],
+        "markers": {
+          "base_contact": {
+            "joint": "root",
+            "position": [
+              0,
+              0,
+              0
+            ]
+          },
+          "tool_socket": {
+            "joint": "tip",
+            "position": [
+              0.238,
+              1.224,
+              0.023
+            ],
+            "rotation_deg": [
+              0,
+              0,
+              -13
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "flex_keys",
+      "kind": "animation.author",
+      "depends": [
+        "flex_rig"
+      ],
+      "params": {
+        "asset": "flex_rig",
+        "clips": [
+          {
+            "name": "flex",
+            "tracks": [
+              {
+                "node": "mid",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  1,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    2,
+                    -3,
+                    19
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              {
+                "node": "bend",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  1,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    -8,
+                    2,
+                    16
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              {
+                "node": "fork",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  1,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    3,
+                    1,
+                    -17
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "flex_motion",
+      "kind": "animation.compose",
+      "depends": [
+        "flex_keys"
+      ],
+      "params": {
+        "asset": "flex_keys",
+        "name": "controlled_flex",
+        "duration": 2,
+        "fps": 24,
+        "layers": [
+          {
+            "clip": "flex"
+          }
+        ],
+        "review_nodes": [
+          "base_contact",
+          "tool_socket",
+          "fork"
+        ],
+        "checks": [
+          {
+            "kind": "contact",
+            "node": "base_contact",
+            "target": [
+              0,
+              0,
+              0
+            ],
+            "maximum": 1e-06
+          },
+          {
+            "kind": "vertex_contact",
+            "node": "base_shell",
+            "target": [
+              0,
+              0,
+              0
+            ],
+            "maximum": 1e-06
+          },
+          {
+            "kind": "plane_penetration",
+            "node": "elastic_body",
+            "plane": {
+              "normal": [
+                0,
+                1,
+                0
+              ],
+              "offset_m": 0
+            },
+            "maximum": 0.002
+          },
+          {
+            "kind": "loop",
+            "node": "tool_socket",
+            "maximum": 1e-06
+          },
+          {
+            "kind": "collapsed_triangles",
+            "maximum": 0
+          },
+          {
+            "kind": "area_ratio",
+            "maximum": 2.8
+          }
+        ],
+        "strict": true,
+        "review_samples": 25
+      }
+    }
+  ]
+}

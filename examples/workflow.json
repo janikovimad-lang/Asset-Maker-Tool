@@ -1,0 +1,738 @@
+{
+  "schema": 1,
+  "templates": {
+    "module": {
+      "parameters": {
+        "speed": {
+          "type": "number"
+        },
+        "radius": {
+          "type": "number",
+          "default": 0.03
+        },
+        "seed": {
+          "type": "integer",
+          "default": 3
+        }
+      },
+      "inputs": {
+        "surface": "material"
+      },
+      "assets": [
+        {
+          "id": "body",
+          "kind": "model.compose",
+          "params": {
+            "definitions": {
+              "foot": {
+                "geometry": {
+                  "shape": "box",
+                  "size": [
+                    0.3,
+                    0.04,
+                    0.3
+                  ],
+                  "bevel": 0.005
+                },
+                "material": {
+                  "$input": "surface"
+                },
+                "sockets": {
+                  "top": {
+                    "position": [
+                      0,
+                      0.02,
+                      0
+                    ]
+                  }
+                }
+              },
+              "post": {
+                "geometry": {
+                  "shape": "cylinder",
+                  "radius": {
+                    "$param": "radius"
+                  },
+                  "height": 0.22
+                },
+                "material": "steel",
+                "sockets": {
+                  "bottom": {
+                    "position": [
+                      0,
+                      -0.11,
+                      0
+                    ]
+                  }
+                },
+                "slots": {
+                  "top": "rubber"
+                }
+              },
+              "pin": {
+                "geometry": {
+                  "shape": "ring",
+                  "outer_radius": 0.02,
+                  "inner_radius": 0.01,
+                  "height": 0.01
+                },
+                "material": "steel"
+              }
+            },
+            "parts": [
+              {
+                "name": "foot",
+                "definition": "foot"
+              },
+              {
+                "name": "post",
+                "definition": "post",
+                "attach": {
+                  "part": "foot",
+                  "socket": "top",
+                  "own_socket": "bottom"
+                }
+              },
+              {
+                "name": "pin",
+                "definition": "pin",
+                "position": [
+                  0.1,
+                  0.03,
+                  0
+                ],
+                "repeat": {
+                  "mode": "radial",
+                  "count": 4,
+                  "center": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "axis": [
+                    0,
+                    1,
+                    0
+                  ]
+                }
+              }
+            ],
+            "checks": [
+              {
+                "kind": "socket_distance",
+                "a": [
+                  "foot",
+                  "top"
+                ],
+                "b": [
+                  "post",
+                  "bottom"
+                ],
+                "maximum": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "compact",
+          "kind": "model.optimize",
+          "params": {
+            "asset": {
+              "$ref": "body"
+            }
+          }
+        },
+        {
+          "id": "flow",
+          "kind": "fluid.compose",
+          "params": {
+            "mode": "channel",
+            "size": 48,
+            "frames": 8,
+            "columns": 4,
+            "duration_s": 1,
+            "physical": {
+              "speed_m_s": {
+                "$param": "speed"
+              }
+            },
+            "path": {
+              "points": [
+                [
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0.6,
+                  0,
+                  0.1
+                ],
+                [
+                  1,
+                  0.02,
+                  0.4
+                ]
+              ],
+              "width_m": 0.2,
+              "depth_m": 0.035
+            },
+            "material_asset": {
+              "$input": "surface"
+            },
+            "seed": {
+              "$param": "seed"
+            }
+          }
+        },
+        {
+          "id": "surface_channels",
+          "kind": "texture.channels",
+          "params": {
+            "size": 64,
+            "channels": {
+              "R": {
+                "asset": {
+                  "$input": "surface"
+                },
+                "channel": "R"
+              },
+              "G": {
+                "asset": {
+                  "$input": "surface"
+                },
+                "channel": "G"
+              },
+              "B": {
+                "asset": {
+                  "$input": "surface"
+                },
+                "channel": "B"
+              }
+            }
+          }
+        },
+        {
+          "id": "pulse",
+          "kind": "vfx.compose",
+          "params": {
+            "size": 64,
+            "frames": 8,
+            "columns": 4,
+            "fps": 24,
+            "seed": {
+              "$param": "seed"
+            },
+            "emission": true,
+            "layers": [
+              {
+                "type": "planar",
+                "shape": "ring",
+                "scale": [
+                  0.2,
+                  0.2
+                ],
+                "end_scale": [
+                  0.75,
+                  0.75
+                ],
+                "envelope": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0.12,
+                    1
+                  ],
+                  [
+                    0.55,
+                    0.9
+                  ],
+                  [
+                    1,
+                    0
+                  ]
+                ],
+                "color": [
+                  0.3,
+                  0.7,
+                  1
+                ],
+                "hot_color": [
+                  0.9,
+                  1,
+                  1
+                ],
+                "emission": 2
+              }
+            ]
+          }
+        },
+        {
+          "id": "particles",
+          "kind": "particle.compose",
+          "params": {
+            "size": 64,
+            "variants": 4,
+            "columns": 4,
+            "seed": {
+              "$param": "seed"
+            },
+            "layers": [
+              {
+                "type": "planar",
+                "shape": "ellipse",
+                "scale": [
+                  0.5,
+                  0.6
+                ],
+                "noise": 0.6,
+                "shading": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "id": "sound",
+          "kind": "audio.compose",
+          "params": {
+            "duration": 1.0,
+            "layers": [
+              {
+                "name": "fundamental",
+                "type": "harmonic",
+                "design": {
+                  "frequency_hz": 440,
+                  "partials": [
+                    [
+                      1,
+                      1
+                    ],
+                    [
+                      2,
+                      0.2
+                    ]
+                  ]
+                },
+                "gain_db": -6
+              },
+              {
+                "name": "contact",
+                "type": "modal",
+                "design": {
+                  "material": "wood"
+                },
+                "duration": 0.2,
+                "gain_db": -12
+              }
+            ],
+            "seed": {
+              "$param": "seed"
+            },
+            "master": {
+              "target_lufs": -23
+            }
+          }
+        },
+        {
+          "id": "master",
+          "kind": "audio.loudness",
+          "params": {
+            "source": {
+              "asset": {
+                "$ref": "sound"
+              }
+            },
+            "master": {
+              "peak_db": -3,
+              "bits": 24
+            }
+          }
+        }
+      ]
+    },
+    "flexure": {
+      "parameters": {
+        "seed": {
+          "type": "integer",
+          "default": 4
+        }
+      },
+      "inputs": {
+        "surface": "material"
+      },
+      "assets": [
+        {
+          "id": "flex",
+          "kind": "model.organic",
+          "params": {
+            "origin": "authored",
+            "lod_count": 0,
+            "parts": [
+              {
+                "name": "flexure",
+                "kind": "sweep",
+                "path": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0.3,
+                    0
+                  ],
+                  [
+                    0,
+                    0.6,
+                    0
+                  ],
+                  [
+                    0,
+                    0.9,
+                    0
+                  ]
+                ],
+                "profile": [
+                  [
+                    0,
+                    0.065,
+                    0.045
+                  ],
+                  [
+                    0.5,
+                    0.052,
+                    0.04
+                  ],
+                  [
+                    1,
+                    0.035,
+                    0.025
+                  ]
+                ],
+                "steps": 48,
+                "sides": 24,
+                "material": {
+                  "$input": "surface"
+                }
+              }
+            ],
+            "seed": {
+              "$param": "seed"
+            }
+          },
+          "depends": []
+        },
+        {
+          "id": "flex_rig",
+          "kind": "rig.hierarchy",
+          "params": {
+            "asset": {
+              "$ref": "flex"
+            },
+            "mode": "smooth",
+            "blend_radius": 0.14,
+            "joints": [
+              {
+                "name": "root",
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "name": "bend",
+                "parent": "root",
+                "position": [
+                  0,
+                  0.3,
+                  0
+                ],
+                "rotation_deg": [
+                  0,
+                  0,
+                  12
+                ]
+              },
+              {
+                "name": "top",
+                "parent": "bend",
+                "position": [
+                  0,
+                  0.6,
+                  0
+                ],
+                "rotation_deg": [
+                  0,
+                  0,
+                  -12
+                ]
+              },
+              {
+                "name": "tip",
+                "parent": "top",
+                "position": [
+                  0,
+                  0.9,
+                  0
+                ]
+              }
+            ]
+          },
+          "depends": [
+            "flex"
+          ]
+        },
+        {
+          "id": "flex_clips",
+          "kind": "animation.author",
+          "params": {
+            "asset": {
+              "$ref": "flex_rig"
+            },
+            "clips": [
+              {
+                "name": "sway",
+                "tracks": [
+                  {
+                    "node": "bend",
+                    "path": "rotation_deg",
+                    "times": [
+                      0,
+                      1,
+                      2
+                    ],
+                    "values": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        0,
+                        0,
+                        -25
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "curl",
+                "tracks": [
+                  {
+                    "node": "top",
+                    "path": "rotation_deg",
+                    "times": [
+                      0,
+                      1,
+                      2
+                    ],
+                    "values": [
+                      [
+                        0,
+                        0,
+                        0
+                      ],
+                      [
+                        18,
+                        0,
+                        -20
+                      ],
+                      [
+                        0,
+                        0,
+                        0
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          "depends": [
+            "flex_rig"
+          ]
+        },
+        {
+          "id": "flex_motion",
+          "kind": "animation.compose",
+          "params": {
+            "asset": {
+              "$ref": "flex_clips"
+            },
+            "name": "sway_and_curl",
+            "duration": 2,
+            "fps": 30,
+            "layers": [
+              {
+                "clip": "sway"
+              },
+              {
+                "clip": "curl",
+                "mode": "additive",
+                "weight": 0.7
+              }
+            ],
+            "review_nodes": [
+              "bend",
+              "top",
+              "tip"
+            ],
+            "checks": [
+              {
+                "kind": "loop",
+                "node": "tip",
+                "maximum": 0.0001
+              },
+              {
+                "kind": "collapsed_triangles",
+                "maximum": 0
+              },
+              {
+                "kind": "area_ratio",
+                "maximum": 2.5
+              }
+            ],
+            "strict": true
+          },
+          "depends": [
+            "flex_clips"
+          ]
+        },
+        {
+          "id": "flex_reduced",
+          "kind": "animation.reduce",
+          "params": {
+            "asset": {
+              "$ref": "flex_motion"
+            },
+            "rotation_tolerance_deg": 0.01
+          },
+          "depends": [
+            "flex_motion"
+          ]
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "asset": {
+        "id": "shared_surface",
+        "kind": "material.compose",
+        "params": {
+          "tile_m": 0.32,
+          "size": 128,
+          "seed": 3,
+          "fields": {
+            "macro": {
+              "kind": "noise",
+              "scale_m": 0.08
+            },
+            "fine": {
+              "kind": "noise",
+              "scale_m": 0.02
+            },
+            "wear": {
+              "kind": "remap",
+              "field": "macro",
+              "input": [
+                0.64,
+                0.94
+              ]
+            }
+          },
+          "base": {
+            "surface": {
+              "color": {
+                "field": "macro",
+                "low": [
+                  0.13,
+                  0.26,
+                  0.34
+                ],
+                "high": [
+                  0.25,
+                  0.45,
+                  0.52
+                ]
+              },
+              "roughness": 0.32,
+              "metallic": 0,
+              "height_mm": {
+                "field": "fine",
+                "range": [
+                  -0.08,
+                  0.08
+                ]
+              }
+            }
+          },
+          "layers": [
+            {
+              "mask": "wear",
+              "surface": {
+                "color": [
+                  0.5,
+                  0.51,
+                  0.48
+                ],
+                "metallic": 0.9,
+                "roughness": 0.4,
+                "height_mm": -0.12
+              }
+            }
+          ],
+          "outputs": [
+            "basecolor",
+            "orm",
+            "normal",
+            "height",
+            "roughness",
+            "metallic",
+            "ao"
+          ]
+        }
+      }
+    },
+    {
+      "use": "module",
+      "id": "slow",
+      "parameters": {
+        "speed": 0.18,
+        "seed": 15
+      },
+      "inputs": {
+        "surface": "shared_surface"
+      }
+    },
+    {
+      "use": "module",
+      "id": "fast",
+      "parameters": {
+        "speed": 1.4,
+        "radius": 0.045,
+        "seed": 27
+      },
+      "inputs": {
+        "surface": "shared_surface"
+      }
+    },
+    {
+      "use": "flexure",
+      "id": "flex",
+      "inputs": {
+        "surface": "shared_surface"
+      }
+    }
+  ]
+}

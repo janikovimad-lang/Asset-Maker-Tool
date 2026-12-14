@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "stone",
+      "kind": "material.surface",
+      "params": {
+        "style": "concrete",
+        "size": 256,
+        "seed": 20,
+        "tile_m": 1,
+        "color": [
+          0.32,
+          0.3,
+          0.27
+        ],
+        "relief_mm": 5
+      },
+      "depends": []
+    },
+    {
+      "id": "brick_surface",
+      "kind": "material.surface",
+      "params": {
+        "style": "brick",
+        "size": 256,
+        "seed": 21,
+        "tile_m": 0.5
+      },
+      "depends": []
+    },
+    {
+      "id": "metal_surface",
+      "kind": "material.surface",
+      "params": {
+        "style": "brushed_steel",
+        "size": 256,
+        "seed": 22,
+        "tile_m": 0.6
+      },
+      "depends": []
+    },
+    {
+      "id": "rock",
+      "kind": "model.rock",
+      "params": {
+        "size": [
+          1.4,
+          0.85,
+          1.1
+        ],
+        "seed": 5,
+        "subdivisions": 4,
+        "roughness": 0.65,
+        "lod_count": 2,
+        "material": "stone"
+      },
+      "depends": [
+        "stone"
+      ]
+    },
+    {
+      "id": "rock_faceted",
+      "kind": "model.rock",
+      "params": {
+        "size": [
+          0.8,
+          0.5,
+          0.75
+        ],
+        "seed": 8,
+        "subdivisions": 2,
+        "roughness": 0.7,
+        "faceted": true,
+        "lod_count": 1,
+        "material": "stone"
+      },
+      "depends": [
+        "stone"
+      ]
+    },
+    {
+      "id": "shrub",
+      "kind": "model.vegetation",
+      "params": {
+        "height": 1.2,
+        "spread": 0.9,
+        "seed": 3,
+        "branches": 12,
+        "leaves": 10,
+        "lod_count": 2
+      },
+      "depends": []
+    },
+    {
+      "id": "beam",
+      "kind": "model.profile",
+      "params": {
+        "style": "i_beam",
+        "size": [
+          0.24,
+          2.4,
+          0.36
+        ],
+        "material": "metal_surface",
+        "tile_m": 0.6
+      },
+      "depends": [
+        "metal_surface"
+      ]
+    },
+    {
+      "id": "channel",
+      "kind": "model.profile",
+      "params": {
+        "style": "channel",
+        "size": [
+          0.18,
+          1.5,
+          0.25
+        ]
+      },
+      "depends": []
+    },
+    {
+      "id": "angle",
+      "kind": "model.profile",
+      "params": {
+        "style": "angle",
+        "size": [
+          0.16,
+          1.4,
+          0.16
+        ]
+      },
+      "depends": []
+    },
+    {
+      "id": "gear",
+      "kind": "model.gear",
+      "params": {
+        "teeth": 24,
+        "radius": 0.28,
+        "bore_radius": 0.075,
+        "thickness": 0.06,
+        "material": {
+          "name": "machined_steel",
+          "color": [
+            0.3,
+            0.33,
+            0.36,
+            1
+          ],
+          "metallic": 0.8,
+          "roughness": 0.36
+        },
+        "tile_m": 0.6
+      },
+      "depends": []
+    },
+    {
+      "id": "doorway",
+      "kind": "model.architecture",
+      "params": {
+        "style": "doorway",
+        "size": [
+          2.6,
+          2.8,
+          0.24
+        ],
+        "opening": [
+          1.1,
+          2.15
+        ],
+        "material": "stone"
+      },
+      "depends": [
+        "stone"
+      ]
+    },
+    {
+      "id": "stairs",
+      "kind": "model.architecture",
+      "params": {
+        "style": "stairs",
+        "size": [
+          1.4,
+          1.2,
+          2.4
+        ],
+        "steps": 8,
+        "material": "stone"
+      },
+      "depends": [
+        "stone"
+      ]
+    },
+    {
+      "id": "arch",
+      "kind": "model.architecture",
+      "params": {
+        "style": "arch",
+        "size": [
+          2.4,
+          2.6,
+          0.32
+        ],
+        "opening": [
+          0.32
+        ],
+        "segments": 13,
+        "material": "stone",
+        "accent": "brick_surface",
+        "tile_m": 0.5
+      },
+      "depends": [
+        "stone",
+        "brick_surface"
+      ]
+    }
+  ]
+}

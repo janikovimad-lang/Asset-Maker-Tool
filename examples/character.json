@@ -1,0 +1,5 @@
+{"schema":1,"assets":[
+{"id":"character_fixture","kind":"character.audit","params":{"source":"character_fixture.glb","license":"AMT original synthetic example fixture","required_joints":["root_joint","upper_joint"],"required_clips":["test_motion"]}},
+{"id":"morph_fixture","kind":"character.morph","params":{"source":"character_fixture.glb","license":"AMT original synthetic example fixture","mesh":0,"weights":{"width":0.75}}},
+{"id":"visor_fitted","kind":"model.accessory_fit","params":{"source":"accessory_fixture.glb","license":"AMT original synthetic example fixture","source_points":[[0,0,0],[0.1,0,0],[0,0.04,0]],"target_points":[[0,1.66,0.15],[0.12,1.66,0.15],[0,1.708,0.15]],"max_error_m":0.0001}}
+]}

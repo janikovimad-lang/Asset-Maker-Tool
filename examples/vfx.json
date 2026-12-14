@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "smoke",
+      "kind": "vfx.volume",
+      "params": {
+        "kind": "smoke",
+        "size": 192,
+        "grid": 64,
+        "frames": 24,
+        "columns": 6,
+        "substeps": 3,
+        "duration": 2.3,
+        "seed": 12,
+        "fps": 20
+      }
+    },
+    {
+      "id": "plume",
+      "kind": "vfx.volume",
+      "params": {
+        "kind": "plume",
+        "size": 192,
+        "grid": 64,
+        "frames": 24,
+        "columns": 6,
+        "substeps": 3,
+        "duration": 2.3,
+        "seed": 13,
+        "fps": 20
+      }
+    },
+    {
+      "id": "steam",
+      "kind": "vfx.volume",
+      "params": {
+        "kind": "steam",
+        "size": 192,
+        "grid": 64,
+        "frames": 24,
+        "columns": 6,
+        "substeps": 3,
+        "duration": 2.3,
+        "seed": 14,
+        "fps": 20
+      }
+    },
+    {
+      "id": "dust",
+      "kind": "vfx.volume",
+      "params": {
+        "kind": "dust",
+        "size": 192,
+        "grid": 64,
+        "frames": 24,
+        "columns": 6,
+        "substeps": 3,
+        "duration": 2.3,
+        "seed": 15,
+        "fps": 20
+      }
+    },
+    {
+      "id": "fire",
+      "kind": "vfx.volume",
+      "params": {
+        "kind": "fire",
+        "size": 192,
+        "grid": 64,
+        "frames": 24,
+        "columns": 6,
+        "substeps": 3,
+        "duration": 2.3,
+        "seed": 16,
+        "fps": 20
+      }
+    },
+    {
+      "id": "explosion",
+      "kind": "vfx.volume",
+      "params": {
+        "kind": "explosion",
+        "size": 192,
+        "grid": 64,
+        "frames": 24,
+        "columns": 6,
+        "substeps": 3,
+        "duration": 1.8,
+        "seed": 17,
+        "fps": 20,
+        "views": [
+          "front",
+          "side"
+        ]
+      }
+    },
+    {
+      "id": "electric_arc",
+      "kind": "vfx.electric",
+      "params": {
+        "size": 192,
+        "frames": 24,
+        "columns": 6,
+        "seed": 13
+      }
+    },
+    {
+      "id": "stone",
+      "kind": "particle.detail",
+      "params": {
+        "kind": "stone",
+        "variants": 12,
+        "seed": 5
+      }
+    },
+    {
+      "id": "metal",
+      "kind": "particle.detail",
+      "params": {
+        "kind": "metal",
+        "variants": 12,
+        "seed": 6
+      }
+    },
+    {
+      "id": "ember",
+      "kind": "particle.detail",
+      "params": {
+        "kind": "ember",
+        "variants": 12,
+        "seed": 7
+      }
+    },
+    {
+      "id": "ash",
+      "kind": "particle.detail",
+      "params": {
+        "kind": "ash",
+        "variants": 12,
+        "seed": 8
+      }
+    },
+    {
+      "id": "spark",
+      "kind": "particle.detail",
+      "params": {
+        "kind": "spark",
+        "variants": 12,
+        "seed": 9
+      }
+    },
+    {
+      "id": "droplet",
+      "kind": "particle.detail",
+      "params": {
+        "kind": "droplet",
+        "variants": 12,
+        "seed": 10
+      }
+    }
+  ]
+}

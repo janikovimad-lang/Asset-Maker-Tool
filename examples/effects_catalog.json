@@ -1,0 +1,82 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "pulse",
+      "kind": "vfx.compose",
+      "params": {
+        "size": 64,
+        "frames": 8,
+        "columns": 4,
+        "fps": 24,
+        "seed": 21,
+        "emission": true,
+        "layers": [
+          {
+            "type": "planar",
+            "shape": "ring",
+            "scale": [
+              0.2,
+              0.2
+            ],
+            "end_scale": [
+              0.75,
+              0.75
+            ],
+            "envelope": [
+              [
+                0,
+                0
+              ],
+              [
+                0.12,
+                1
+              ],
+              [
+                0.55,
+                0.9
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "color": [
+              0.3,
+              0.7,
+              1
+            ],
+            "hot_color": [
+              0.9,
+              1,
+              1
+            ],
+            "emission": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "chips",
+      "kind": "particle.compose",
+      "params": {
+        "size": 64,
+        "variants": 4,
+        "columns": 4,
+        "seed": 13,
+        "layers": [
+          {
+            "type": "planar",
+            "shape": "ellipse",
+            "scale": [
+              0.5,
+              0.6
+            ],
+            "noise": 0.6,
+            "shading": 0.8
+          }
+        ]
+      }
+    }
+  ]
+}

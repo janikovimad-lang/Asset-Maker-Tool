@@ -1,0 +1,528 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "steel_hit",
+      "kind": "audio.event",
+      "params": {
+        "style": "impact",
+        "material": "steel",
+        "duration": 1.1,
+        "variants": 3,
+        "seed": 100,
+        "master": {
+          "peak_db": -3
+        }
+      }
+    },
+    {
+      "id": "aluminum_hit",
+      "kind": "audio.event",
+      "params": {
+        "style": "impact",
+        "material": "aluminum",
+        "duration": 1.1,
+        "variants": 3,
+        "seed": 101,
+        "master": {
+          "peak_db": -3
+        }
+      }
+    },
+    {
+      "id": "wood_hit",
+      "kind": "audio.event",
+      "params": {
+        "style": "impact",
+        "material": "wood",
+        "duration": 1.1,
+        "variants": 3,
+        "seed": 102,
+        "master": {
+          "peak_db": -3
+        }
+      }
+    },
+    {
+      "id": "concrete_hit",
+      "kind": "audio.event",
+      "params": {
+        "style": "impact",
+        "material": "concrete",
+        "duration": 1.1,
+        "variants": 3,
+        "seed": 103,
+        "master": {
+          "peak_db": -3
+        }
+      }
+    },
+    {
+      "id": "glass_hit",
+      "kind": "audio.event",
+      "params": {
+        "style": "impact",
+        "material": "glass",
+        "duration": 1.1,
+        "variants": 3,
+        "seed": 104,
+        "master": {
+          "peak_db": -3
+        }
+      }
+    },
+    {
+      "id": "rubber_hit",
+      "kind": "audio.event",
+      "params": {
+        "style": "impact",
+        "material": "rubber",
+        "duration": 1.1,
+        "variants": 3,
+        "seed": 105,
+        "master": {
+          "peak_db": -3
+        }
+      }
+    },
+    {
+      "id": "gravel_hit",
+      "kind": "audio.event",
+      "params": {
+        "style": "impact",
+        "material": "gravel",
+        "duration": 1.1,
+        "variants": 3,
+        "seed": 106,
+        "master": {
+          "peak_db": -3
+        }
+      }
+    },
+    {
+      "id": "ceramic_hit",
+      "kind": "audio.event",
+      "params": {
+        "style": "impact",
+        "material": "ceramic",
+        "duration": 1.1,
+        "variants": 3,
+        "seed": 107,
+        "master": {
+          "peak_db": -3
+        }
+      }
+    },
+    {
+      "id": "plastic_hit",
+      "kind": "audio.event",
+      "params": {
+        "style": "impact",
+        "material": "plastic",
+        "duration": 1.1,
+        "variants": 3,
+        "seed": 108,
+        "master": {
+          "peak_db": -3
+        }
+      }
+    },
+    {
+      "id": "glass_break",
+      "kind": "audio.event",
+      "params": {
+        "style": "fracture",
+        "material": "glass",
+        "duration": 1.65,
+        "variants": 2,
+        "seed": 234,
+        "master": {
+          "peak_db": -2
+        }
+      }
+    },
+    {
+      "id": "wood_break",
+      "kind": "audio.event",
+      "params": {
+        "style": "fracture",
+        "material": "wood",
+        "duration": 1.65,
+        "variants": 2,
+        "seed": 234,
+        "master": {
+          "peak_db": -2
+        }
+      }
+    },
+    {
+      "id": "concrete_break",
+      "kind": "audio.event",
+      "params": {
+        "style": "fracture",
+        "material": "concrete",
+        "duration": 1.65,
+        "variants": 2,
+        "seed": 234,
+        "master": {
+          "peak_db": -2
+        }
+      }
+    },
+    {
+      "id": "gravel_step",
+      "kind": "audio.event",
+      "params": {
+        "style": "footstep",
+        "material": "gravel",
+        "duration": 0.48,
+        "variants": 4,
+        "seed": 55,
+        "master": {
+          "peak_db": -6
+        }
+      }
+    },
+    {
+      "id": "explosion",
+      "kind": "audio.event",
+      "params": {
+        "style": "explosion",
+        "duration": 2.8,
+        "variants": 2,
+        "seed": 191,
+        "master": {
+          "peak_db": -2,
+          "bits": 24
+        }
+      }
+    },
+    {
+      "id": "energy",
+      "kind": "audio.event",
+      "params": {
+        "style": "energy",
+        "duration": 1.3,
+        "variants": 2,
+        "seed": 15
+      }
+    },
+    {
+      "id": "motor_loop",
+      "kind": "audio.machine",
+      "params": {
+        "style": "motor",
+        "duration": 4,
+        "variants": 1,
+        "rpm": 900,
+        "seed": 42,
+        "master": {
+          "peak_db": -6,
+          "rms_db": -18
+        }
+      }
+    },
+    {
+      "id": "fan_loop",
+      "kind": "audio.machine",
+      "params": {
+        "style": "fan",
+        "duration": 4,
+        "variants": 1,
+        "rpm": 1020,
+        "seed": 43,
+        "master": {
+          "peak_db": -6,
+          "rms_db": -18
+        }
+      }
+    },
+    {
+      "id": "hydraulic_loop",
+      "kind": "audio.machine",
+      "params": {
+        "style": "hydraulic",
+        "duration": 4,
+        "variants": 1,
+        "rpm": 1140,
+        "seed": 44,
+        "master": {
+          "peak_db": -6,
+          "rms_db": -18
+        }
+      }
+    },
+    {
+      "id": "gearbox_loop",
+      "kind": "audio.machine",
+      "params": {
+        "style": "gearbox",
+        "duration": 4,
+        "variants": 1,
+        "rpm": 1260,
+        "seed": 45,
+        "master": {
+          "peak_db": -6,
+          "rms_db": -18
+        }
+      }
+    },
+    {
+      "id": "compressor_loop",
+      "kind": "audio.machine",
+      "params": {
+        "style": "compressor",
+        "duration": 4,
+        "variants": 1,
+        "rpm": 1380,
+        "seed": 46,
+        "master": {
+          "peak_db": -6,
+          "rms_db": -18
+        }
+      }
+    },
+    {
+      "id": "servo_loop",
+      "kind": "audio.machine",
+      "params": {
+        "style": "servo",
+        "duration": 4,
+        "variants": 1,
+        "rpm": 1500,
+        "seed": 47,
+        "master": {
+          "peak_db": -6,
+          "rms_db": -18
+        }
+      }
+    },
+    {
+      "id": "motor_start",
+      "kind": "audio.machine",
+      "params": {
+        "style": "motor",
+        "mode": "start",
+        "duration": 2.2,
+        "variants": 1,
+        "rpm": 1800,
+        "seed": 14
+      }
+    },
+    {
+      "id": "motor_stop",
+      "kind": "audio.machine",
+      "params": {
+        "style": "motor",
+        "mode": "stop",
+        "duration": 2.2,
+        "variants": 1,
+        "rpm": 1800,
+        "seed": 14
+      }
+    },
+    {
+      "id": "wind_bed",
+      "kind": "audio.environment",
+      "params": {
+        "style": "wind",
+        "duration": 6,
+        "variants": 1,
+        "stereo_width": 0.55,
+        "seed": 400,
+        "master": {
+          "peak_db": -4,
+          "rms_db": -20
+        }
+      }
+    },
+    {
+      "id": "rain_bed",
+      "kind": "audio.environment",
+      "params": {
+        "style": "rain",
+        "duration": 6,
+        "variants": 1,
+        "stereo_width": 0.55,
+        "seed": 401,
+        "master": {
+          "peak_db": -4,
+          "rms_db": -20
+        }
+      }
+    },
+    {
+      "id": "fire_bed",
+      "kind": "audio.environment",
+      "params": {
+        "style": "fire",
+        "duration": 6,
+        "variants": 1,
+        "stereo_width": 0.55,
+        "seed": 402,
+        "master": {
+          "peak_db": -4,
+          "rms_db": -20
+        }
+      }
+    },
+    {
+      "id": "steam_bed",
+      "kind": "audio.environment",
+      "params": {
+        "style": "steam",
+        "duration": 6,
+        "variants": 1,
+        "stereo_width": 0.55,
+        "seed": 403,
+        "master": {
+          "peak_db": -4,
+          "rms_db": -20
+        }
+      }
+    },
+    {
+      "id": "factory_bed",
+      "kind": "audio.environment",
+      "params": {
+        "style": "factory",
+        "duration": 6,
+        "variants": 1,
+        "stereo_width": 0.55,
+        "seed": 404,
+        "master": {
+          "peak_db": -4,
+          "rms_db": -20
+        }
+      }
+    },
+    {
+      "id": "water_bed",
+      "kind": "audio.environment",
+      "params": {
+        "style": "water",
+        "duration": 6,
+        "variants": 1,
+        "stereo_width": 0.55,
+        "seed": 405,
+        "master": {
+          "peak_db": -4,
+          "rms_db": -20
+        }
+      }
+    },
+    {
+      "id": "source_master",
+      "kind": "audio.master",
+      "params": {
+        "source": {
+          "file": "fixture.wav",
+          "license": "CC0-1.0; original synthetic AMT fixture",
+          "credit": "AMT"
+        },
+        "master": {
+          "eq": [
+            {
+              "hz": 117,
+              "db": -5,
+              "q": 2
+            },
+            {
+              "hz": 370,
+              "db": 3
+            }
+          ],
+          "compressor": {
+            "threshold_db": -20,
+            "ratio": 2.5
+          },
+          "peak_db": -2,
+          "bits": 24
+        }
+      }
+    },
+    {
+      "id": "source_variants",
+      "kind": "audio.variations",
+      "params": {
+        "source": {
+          "file": "fixture.wav",
+          "license": "CC0-1.0; original synthetic AMT fixture"
+        },
+        "variants": 3,
+        "seed": 8,
+        "pitch_range": [
+          -2,
+          2
+        ],
+        "gain_range": [
+          -5,
+          0
+        ],
+        "master": {
+          "peak_db": -3
+        }
+      }
+    },
+    {
+      "id": "source_loop",
+      "kind": "audio.master",
+      "params": {
+        "source": {
+          "file": "fixture.wav",
+          "license": "CC0-1.0; original synthetic AMT fixture"
+        },
+        "loop_crossfade_ms": 120,
+        "master": {
+          "rms_db": -18
+        }
+      }
+    },
+    {
+      "id": "machine_impact",
+      "kind": "audio.mix",
+      "params": {
+        "layers": [
+          {
+            "source": {
+              "asset": "steel_hit",
+              "take": 1
+            },
+            "gain_db": -5,
+            "pan": -0.3
+          },
+          {
+            "source": {
+              "asset": "source_master",
+              "take": 1
+            },
+            "offset_s": 0.035,
+            "gain_db": -10,
+            "pitch_semitones": -3,
+            "pan": 0.35
+          },
+          {
+            "source": {
+              "asset": "concrete_hit",
+              "take": 2
+            },
+            "offset_s": 0.09,
+            "gain_db": -11
+          }
+        ],
+        "master": {
+          "peak_db": -2,
+          "compressor": {
+            "threshold_db": -15,
+            "ratio": 2
+          }
+        }
+      },
+      "depends": [
+        "steel_hit",
+        "source_master",
+        "concrete_hit"
+      ]
+    }
+  ]
+}

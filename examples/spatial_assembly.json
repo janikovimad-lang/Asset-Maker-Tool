@@ -1,0 +1,1740 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "fixture_original",
+      "kind": "model.compose",
+      "params": {
+        "origin": "ground",
+        "definitions": {
+          "base": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.98,
+                0.094,
+                0.63
+              ],
+              "bevel": 0.02,
+              "segments": 5
+            },
+            "material": {
+              "name": "Dark cast alloy",
+              "color": [
+                0.044,
+                0.067,
+                0.088,
+                1
+              ],
+              "metallic": 0.54,
+              "roughness": 0.34
+            }
+          },
+          "pivot": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.1,
+              "height": 0.11,
+              "segments": 56
+            },
+            "material": {
+              "name": "Dark cast alloy",
+              "color": [
+                0.044,
+                0.067,
+                0.088,
+                1
+              ],
+              "metallic": 0.54,
+              "roughness": 0.34
+            },
+            "slots": {
+              "top": {
+                "name": "Stainless",
+                "color": [
+                  0.47,
+                  0.55,
+                  0.57,
+                  1
+                ],
+                "metallic": 0.65,
+                "roughness": 0.27
+              }
+            }
+          },
+          "trim": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.102,
+              "height": 0.015,
+              "segments": 56
+            },
+            "material": {
+              "name": "Satin brass",
+              "color": [
+                0.6,
+                0.33,
+                0.11,
+                1
+              ],
+              "metallic": 0.73,
+              "roughness": 0.27
+            }
+          },
+          "deck": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.91,
+                0.085,
+                0.54
+              ],
+              "bevel": 0.026,
+              "segments": 5
+            },
+            "material": {
+              "name": "Aegean enamel",
+              "color": [
+                0.038,
+                0.19,
+                0.24,
+                1
+              ],
+              "metallic": 0.4,
+              "roughness": 0.29
+            },
+            "sockets": {
+              "joint": {
+                "position": [
+                  0,
+                  -0.0425,
+                  0
+                ]
+              }
+            }
+          },
+          "stud": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.029,
+              "height": 0.048,
+              "segments": 28
+            },
+            "material": {
+              "name": "Stainless",
+              "color": [
+                0.47,
+                0.55,
+                0.57,
+                1
+              ],
+              "metallic": 0.65,
+              "roughness": 0.27
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  -0.024,
+                  0
+                ]
+              }
+            },
+            "slots": {
+              "top": {
+                "name": "Satin brass",
+                "color": [
+                  0.6,
+                  0.33,
+                  0.11,
+                  1
+                ],
+                "metallic": 0.73,
+                "roughness": 0.27
+              }
+            }
+          },
+          "collar": {
+            "geometry": {
+              "shape": "ring",
+              "outer_radius": 0.096,
+              "inner_radius": 0.066,
+              "height": 0.036,
+              "segments": 64
+            },
+            "material": {
+              "name": "Copper gasket",
+              "color": [
+                0.63,
+                0.14,
+                0.044,
+                1
+              ],
+              "metallic": 0.47,
+              "roughness": 0.38
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  -0.018,
+                  0
+                ]
+              }
+            }
+          },
+          "seat": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.061,
+              "height": 0.046,
+              "segments": 48
+            },
+            "material": {
+              "name": "Graphite seal",
+              "color": [
+                0.028,
+                0.031,
+                0.033,
+                1
+              ],
+              "metallic": 0.08,
+              "roughness": 0.82
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  -0.023,
+                  0
+                ]
+              }
+            }
+          },
+          "cap": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.28,
+                0.054,
+                0.14
+              ],
+              "bevel": 0.017,
+              "segments": 6
+            },
+            "material": {
+              "name": "Stainless",
+              "color": [
+                0.47,
+                0.55,
+                0.57,
+                1
+              ],
+              "metallic": 0.65,
+              "roughness": 0.27
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  -0.027,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        "parts": [
+          {
+            "name": "platform",
+            "definition": "base"
+          },
+          {
+            "name": "hinge",
+            "definition": "pivot",
+            "parent": "platform",
+            "position": [
+              0,
+              0.098,
+              0
+            ]
+          },
+          {
+            "name": "hinge_rim",
+            "definition": "trim",
+            "parent": "hinge",
+            "position": [
+              0,
+              -0.015,
+              0
+            ]
+          },
+          {
+            "name": "plate",
+            "definition": "deck",
+            "rotation": [
+              -11,
+              0,
+              -6
+            ],
+            "attach": {
+              "part": "platform",
+              "frame": {
+                "position": [
+                  0,
+                  0.15,
+                  0
+                ],
+                "up": [
+                  0,
+                  1,
+                  0
+                ],
+                "forward": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "own_socket": "joint"
+            }
+          },
+          {
+            "name": "pin",
+            "definition": "stud",
+            "attach": {
+              "part": "plate",
+              "own_socket": "foot",
+              "surface": {
+                "direction": [
+                  0,
+                  -1,
+                  0
+                ],
+                "tangent": [
+                  0,
+                  0,
+                  1
+                ],
+                "max_distance_m": 0.75,
+                "offset_m": -0.004,
+                "origin": [
+                  -0.325,
+                  0.26,
+                  -0.18
+                ]
+              }
+            },
+            "repeat": {
+              "mode": "surface",
+              "counts": [
+                4,
+                2
+              ],
+              "step_u": [
+                0.212,
+                0,
+                0
+              ],
+              "step_v": [
+                0,
+                0,
+                0.36
+              ],
+              "seed": 127,
+              "jitter": 0.023
+            }
+          },
+          {
+            "name": "ring",
+            "definition": "collar",
+            "attach": {
+              "part": "plate",
+              "own_socket": "foot",
+              "surface": {
+                "direction": [
+                  0,
+                  -1,
+                  0
+                ],
+                "tangent": [
+                  0,
+                  0,
+                  1
+                ],
+                "max_distance_m": 0.75,
+                "offset_m": -0.002,
+                "origin": [
+                  -0.19,
+                  0.25,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "name": "seal",
+            "definition": "seat",
+            "attach": {
+              "part": "plate",
+              "own_socket": "foot",
+              "surface": {
+                "direction": [
+                  0,
+                  -1,
+                  0
+                ],
+                "tangent": [
+                  0,
+                  0,
+                  1
+                ],
+                "max_distance_m": 0.75,
+                "offset_m": 0.001,
+                "origin": [
+                  -0.19,
+                  0.25,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "name": "badge",
+            "definition": "cap",
+            "attach": {
+              "part": "plate",
+              "own_socket": "foot",
+              "surface": {
+                "direction": [
+                  0,
+                  -1,
+                  0
+                ],
+                "tangent": [
+                  0,
+                  0,
+                  1
+                ],
+                "max_distance_m": 0.75,
+                "offset_m": 0,
+                "origin": [
+                  0.18,
+                  0.25,
+                  0
+                ]
+              }
+            }
+          }
+        ],
+        "checks": [
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_1",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_2",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_3",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_4",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_5",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_6",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_7",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "ring",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.002015,
+              -0.0019850000000000002
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "seal",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "clearance",
+            "range_m": [
+              0.000985,
+              0.001015
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "badge",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "contact",
+            "range_m": [
+              -1.5e-05,
+              1.5e-05
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "mesh_clearance",
+            "a": "ring",
+            "b": "seal",
+            "range_m": [
+              0.0047,
+              0.0053
+            ],
+            "intent": "clearance"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixture_refit",
+      "kind": "model.compose",
+      "params": {
+        "origin": "ground",
+        "definitions": {
+          "base": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.98,
+                0.094,
+                0.63
+              ],
+              "bevel": 0.02,
+              "segments": 5
+            },
+            "material": {
+              "name": "Dark cast alloy",
+              "color": [
+                0.044,
+                0.067,
+                0.088,
+                1
+              ],
+              "metallic": 0.54,
+              "roughness": 0.34
+            }
+          },
+          "pivot": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.1,
+              "height": 0.11,
+              "segments": 56
+            },
+            "material": {
+              "name": "Dark cast alloy",
+              "color": [
+                0.044,
+                0.067,
+                0.088,
+                1
+              ],
+              "metallic": 0.54,
+              "roughness": 0.34
+            },
+            "slots": {
+              "top": {
+                "name": "Stainless",
+                "color": [
+                  0.47,
+                  0.55,
+                  0.57,
+                  1
+                ],
+                "metallic": 0.65,
+                "roughness": 0.27
+              }
+            }
+          },
+          "trim": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.102,
+              "height": 0.015,
+              "segments": 56
+            },
+            "material": {
+              "name": "Satin brass",
+              "color": [
+                0.6,
+                0.33,
+                0.11,
+                1
+              ],
+              "metallic": 0.73,
+              "roughness": 0.27
+            }
+          },
+          "deck": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.91,
+                0.125,
+                0.54
+              ],
+              "bevel": 0.026,
+              "segments": 5
+            },
+            "material": {
+              "name": "Aegean enamel",
+              "color": [
+                0.038,
+                0.19,
+                0.24,
+                1
+              ],
+              "metallic": 0.4,
+              "roughness": 0.29
+            },
+            "sockets": {
+              "joint": {
+                "position": [
+                  0,
+                  -0.0625,
+                  0
+                ]
+              }
+            }
+          },
+          "stud": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.029,
+              "height": 0.048,
+              "segments": 28
+            },
+            "material": {
+              "name": "Stainless",
+              "color": [
+                0.47,
+                0.55,
+                0.57,
+                1
+              ],
+              "metallic": 0.65,
+              "roughness": 0.27
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  -0.024,
+                  0
+                ]
+              }
+            },
+            "slots": {
+              "top": {
+                "name": "Satin brass",
+                "color": [
+                  0.6,
+                  0.33,
+                  0.11,
+                  1
+                ],
+                "metallic": 0.73,
+                "roughness": 0.27
+              }
+            }
+          },
+          "collar": {
+            "geometry": {
+              "shape": "ring",
+              "outer_radius": 0.096,
+              "inner_radius": 0.066,
+              "height": 0.036,
+              "segments": 64
+            },
+            "material": {
+              "name": "Copper gasket",
+              "color": [
+                0.63,
+                0.14,
+                0.044,
+                1
+              ],
+              "metallic": 0.47,
+              "roughness": 0.38
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  -0.018,
+                  0
+                ]
+              }
+            }
+          },
+          "seat": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.061,
+              "height": 0.046,
+              "segments": 48
+            },
+            "material": {
+              "name": "Graphite seal",
+              "color": [
+                0.028,
+                0.031,
+                0.033,
+                1
+              ],
+              "metallic": 0.08,
+              "roughness": 0.82
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  -0.023,
+                  0
+                ]
+              }
+            }
+          },
+          "cap": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.28,
+                0.054,
+                0.14
+              ],
+              "bevel": 0.017,
+              "segments": 6
+            },
+            "material": {
+              "name": "Stainless",
+              "color": [
+                0.47,
+                0.55,
+                0.57,
+                1
+              ],
+              "metallic": 0.65,
+              "roughness": 0.27
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  -0.027,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        "parts": [
+          {
+            "name": "platform",
+            "definition": "base"
+          },
+          {
+            "name": "hinge",
+            "definition": "pivot",
+            "parent": "platform",
+            "position": [
+              0,
+              0.098,
+              0
+            ]
+          },
+          {
+            "name": "hinge_rim",
+            "definition": "trim",
+            "parent": "hinge",
+            "position": [
+              0,
+              -0.015,
+              0
+            ]
+          },
+          {
+            "name": "plate",
+            "definition": "deck",
+            "rotation": [
+              7,
+              0,
+              -6
+            ],
+            "attach": {
+              "part": "platform",
+              "frame": {
+                "position": [
+                  0,
+                  0.15,
+                  0
+                ],
+                "up": [
+                  0,
+                  1,
+                  0
+                ],
+                "forward": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "own_socket": "joint"
+            }
+          },
+          {
+            "name": "pin",
+            "definition": "stud",
+            "attach": {
+              "part": "plate",
+              "own_socket": "foot",
+              "surface": {
+                "direction": [
+                  0,
+                  -1,
+                  0
+                ],
+                "tangent": [
+                  0,
+                  0,
+                  1
+                ],
+                "max_distance_m": 0.75,
+                "offset_m": -0.004,
+                "origin": [
+                  -0.325,
+                  0.26,
+                  -0.18
+                ]
+              }
+            },
+            "repeat": {
+              "mode": "surface",
+              "counts": [
+                4,
+                2
+              ],
+              "step_u": [
+                0.212,
+                0,
+                0
+              ],
+              "step_v": [
+                0,
+                0,
+                0.36
+              ],
+              "seed": 127,
+              "jitter": 0.023
+            }
+          },
+          {
+            "name": "ring",
+            "definition": "collar",
+            "attach": {
+              "part": "plate",
+              "own_socket": "foot",
+              "surface": {
+                "direction": [
+                  0,
+                  -1,
+                  0
+                ],
+                "tangent": [
+                  0,
+                  0,
+                  1
+                ],
+                "max_distance_m": 0.75,
+                "offset_m": -0.002,
+                "origin": [
+                  -0.19,
+                  0.25,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "name": "seal",
+            "definition": "seat",
+            "attach": {
+              "part": "plate",
+              "own_socket": "foot",
+              "surface": {
+                "direction": [
+                  0,
+                  -1,
+                  0
+                ],
+                "tangent": [
+                  0,
+                  0,
+                  1
+                ],
+                "max_distance_m": 0.75,
+                "offset_m": 0.001,
+                "origin": [
+                  -0.19,
+                  0.25,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "name": "badge",
+            "definition": "cap",
+            "attach": {
+              "part": "plate",
+              "own_socket": "foot",
+              "surface": {
+                "direction": [
+                  0,
+                  -1,
+                  0
+                ],
+                "tangent": [
+                  0,
+                  0,
+                  1
+                ],
+                "max_distance_m": 0.75,
+                "offset_m": 0,
+                "origin": [
+                  0.18,
+                  0.25,
+                  0
+                ]
+              }
+            }
+          }
+        ],
+        "checks": [
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_1",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_2",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_3",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_4",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_5",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_6",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "pin_7",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.004015,
+              -0.003985
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "ring",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "insertion",
+            "range_m": [
+              -0.002015,
+              -0.0019850000000000002
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "seal",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "clearance",
+            "range_m": [
+              0.000985,
+              0.001015
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "surface_gap",
+            "probe": [
+              "badge",
+              "foot"
+            ],
+            "target": "plate",
+            "intent": "contact",
+            "range_m": [
+              -1.5e-05,
+              1.5e-05
+            ],
+            "search_m": 0.1
+          },
+          {
+            "kind": "mesh_clearance",
+            "a": "ring",
+            "b": "seal",
+            "range_m": [
+              0.0047,
+              0.0053
+            ],
+            "intent": "clearance"
+          }
+        ]
+      }
+    },
+    {
+      "id": "branch_source",
+      "kind": "model.compose",
+      "params": {
+        "origin": "authored",
+        "definitions": {
+          "body": {
+            "geometry": {
+              "shape": "loft",
+              "outline": [
+                [
+                  -0.095,
+                  -0.074
+                ],
+                [
+                  0.095,
+                  -0.074
+                ],
+                [
+                  0.099,
+                  0.054
+                ],
+                [
+                  0.053,
+                  0.089
+                ],
+                [
+                  -0.074,
+                  0.089
+                ],
+                [
+                  -0.104,
+                  0.036
+                ]
+              ],
+              "sections": [
+                {
+                  "y": 0,
+                  "socket": "bottom"
+                },
+                {
+                  "y": 0.24,
+                  "scale": [
+                    1.26,
+                    1.2
+                  ]
+                },
+                {
+                  "y": 0.58,
+                  "scale": [
+                    0.86,
+                    0.88
+                  ]
+                },
+                {
+                  "y": 0.82,
+                  "scale": [
+                    0.62,
+                    0.65
+                  ],
+                  "socket": "neck"
+                }
+              ],
+              "path": {
+                "points": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0.03,
+                    0.22,
+                    -0.015
+                  ],
+                  [
+                    0.145,
+                    0.53,
+                    -0.018
+                  ],
+                  [
+                    0.22,
+                    0.81,
+                    0.012
+                  ]
+                ]
+              },
+              "steps": 12,
+              "corner_cut": 0.12
+            },
+            "material": {
+              "name": "Blue spruce ceramic",
+              "color": [
+                0.045,
+                0.22,
+                0.21,
+                1
+              ],
+              "metallic": 0.16,
+              "roughness": 0.52
+            }
+          }
+        },
+        "parts": [
+          {
+            "name": "branch",
+            "definition": "body"
+          }
+        ],
+        "checks": []
+      }
+    },
+    {
+      "id": "curved_assembly",
+      "kind": "model.compose",
+      "depends": [
+        "branch_source"
+      ],
+      "params": {
+        "origin": "ground",
+        "definitions": {
+          "stand": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.27,
+              "height": 0.075,
+              "segments": 56
+            },
+            "material": {
+              "name": "Dark cast alloy",
+              "color": [
+                0.044,
+                0.067,
+                0.088,
+                1
+              ],
+              "metallic": 0.54,
+              "roughness": 0.34
+            },
+            "sockets": {
+              "center": {
+                "position": [
+                  0,
+                  0.0375,
+                  0
+                ]
+              }
+            }
+          },
+          "core": {
+            "geometry": {
+              "shape": "asset",
+              "asset": "branch_source"
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "sprout": {
+            "geometry": {
+              "shape": "loft",
+              "outline": [
+                [
+                  -0.046,
+                  -0.016
+                ],
+                [
+                  0.045,
+                  -0.016
+                ],
+                [
+                  0.049,
+                  0.011
+                ],
+                [
+                  0,
+                  0.032
+                ],
+                [
+                  -0.05,
+                  0.011
+                ]
+              ],
+              "sections": [
+                {
+                  "y": 0,
+                  "scale": [
+                    0.45,
+                    0.76
+                  ],
+                  "slot": "neck"
+                },
+                {
+                  "y": 0.15,
+                  "scale": [
+                    1,
+                    1
+                  ],
+                  "offset": [
+                    0,
+                    0.028
+                  ]
+                },
+                {
+                  "y": 0.285,
+                  "scale": [
+                    0.51,
+                    0.6
+                  ],
+                  "offset": [
+                    0,
+                    0.09
+                  ]
+                },
+                {
+                  "y": 0.352,
+                  "scale": [
+                    0.1,
+                    0.28
+                  ],
+                  "offset": [
+                    0,
+                    0.122
+                  ]
+                }
+              ],
+              "corner_cut": 0.13
+            },
+            "material": {
+              "name": "Celadon",
+              "color": [
+                0.21,
+                0.43,
+                0.33,
+                1
+              ],
+              "metallic": 0.13,
+              "roughness": 0.37
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            },
+            "slots": {
+              "neck": {
+                "name": "Oxidized teal",
+                "color": [
+                  0.05,
+                  0.35,
+                  0.36,
+                  1
+                ],
+                "metallic": 0.42,
+                "roughness": 0.34
+              }
+            }
+          },
+          "neck": {
+            "geometry": {
+              "shape": "loft",
+              "outline": [
+                [
+                  -0.095,
+                  -0.074
+                ],
+                [
+                  0.095,
+                  -0.074
+                ],
+                [
+                  0.099,
+                  0.054
+                ],
+                [
+                  0.053,
+                  0.089
+                ],
+                [
+                  -0.074,
+                  0.089
+                ],
+                [
+                  -0.104,
+                  0.036
+                ]
+              ],
+              "caps": "none",
+              "sections": [
+                {
+                  "y": 0,
+                  "scale": [
+                    0.62,
+                    0.65
+                  ]
+                },
+                {
+                  "y": 0.061,
+                  "scale": [
+                    0.78,
+                    0.74
+                  ]
+                },
+                {
+                  "y": 0.12,
+                  "scale": [
+                    0.43,
+                    0.46
+                  ],
+                  "socket": "tip"
+                }
+              ],
+              "corner_cut": 0.12,
+              "steps": 10
+            },
+            "material": {
+              "name": "Oxidized teal",
+              "color": [
+                0.05,
+                0.35,
+                0.36,
+                1
+              ],
+              "metallic": 0.42,
+              "roughness": 0.34
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "tip": {
+            "geometry": {
+              "shape": "sphere",
+              "radius": 0.05,
+              "rings": 20,
+              "segments": 40
+            },
+            "material": {
+              "name": "Stone porcelain",
+              "color": [
+                0.58,
+                0.68,
+                0.58,
+                1
+              ],
+              "metallic": 0.16,
+              "roughness": 0.35
+            },
+            "sockets": {
+              "foot": {
+                "position": [
+                  0,
+                  -0.046,
+                  0
+                ]
+              }
+            }
+          }
+        },
+        "parts": [
+          {
+            "name": "plinth",
+            "definition": "stand"
+          },
+          {
+            "name": "sweep",
+            "definition": "core",
+            "attach": {
+              "part": "plinth",
+              "socket": "center",
+              "own_socket": "foot"
+            },
+            "rotation": [
+              3,
+              -12,
+              -8
+            ]
+          },
+          {
+            "name": "leaf",
+            "definition": "sprout",
+            "attach": {
+              "part": "sweep",
+              "own_socket": "foot",
+              "surface": {
+                "direction": [
+                  0,
+                  0,
+                  -1
+                ],
+                "tangent": [
+                  0,
+                  1,
+                  0
+                ],
+                "max_distance_m": 0.75,
+                "offset_m": -0.004
+              }
+            },
+            "repeat": {
+              "mode": "surface",
+              "points": [
+                [
+                  0.047,
+                  0.31,
+                  0.34
+                ],
+                [
+                  0.1,
+                  0.49,
+                  0.35
+                ],
+                [
+                  0.17,
+                  0.65,
+                  0.36
+                ]
+              ]
+            },
+            "rotation": [
+              0,
+              -12,
+              11
+            ]
+          },
+          {
+            "name": "side_leaf",
+            "definition": "sprout",
+            "attach": {
+              "part": "sweep",
+              "own_socket": "foot",
+              "surface": {
+                "direction": [
+                  1,
+                  0,
+                  0
+                ],
+                "tangent": [
+                  0,
+                  1,
+                  0
+                ],
+                "max_distance_m": 0.75,
+                "offset_m": -0.004,
+                "origin": [
+                  -0.28,
+                  0.45,
+                  0.011
+                ]
+              }
+            },
+            "rotation": [
+              0,
+              10,
+              -16
+            ]
+          },
+          {
+            "name": "neck",
+            "definition": "neck",
+            "attach": {
+              "part": "sweep",
+              "frame": {
+                "position": [
+                  0.22,
+                  0.81,
+                  0.012
+                ],
+                "up": [
+                  0.075,
+                  0.28,
+                  0.03
+                ],
+                "forward": [
+                  0,
+                  0,
+                  1
+                ]
+              },
+              "own_socket": "foot"
+            }
+          },
+          {
+            "name": "terminal",
+            "definition": "tip",
+            "attach": {
+              "part": "neck",
+              "socket": "tip",
+              "own_socket": "foot"
+            }
+          }
+        ],
+        "checks": [
+          {
+            "kind": "surface_distance",
+            "probe": [
+              "leaf",
+              "foot"
+            ],
+            "target": "sweep",
+            "range_m": [
+              0.0025,
+              0.0055
+            ],
+            "intent": "measurement"
+          },
+          {
+            "kind": "socket_distance",
+            "a": [
+              "neck",
+              "tip"
+            ],
+            "b": [
+              "terminal",
+              "foot"
+            ],
+            "maximum": 1e-06
+          }
+        ]
+      }
+    },
+    {
+      "id": "fixture_refit_opt",
+      "kind": "model.optimize",
+      "depends": [
+        "fixture_refit"
+      ],
+      "params": {
+        "asset": "fixture_refit"
+      }
+    }
+  ]
+}

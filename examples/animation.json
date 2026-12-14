@@ -1,0 +1,278 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "robot",
+      "kind": "character.robot",
+      "params": {
+        "height": 1.8
+      }
+    },
+    {
+      "id": "rigged",
+      "kind": "rig.robot",
+      "depends": [
+        "robot"
+      ],
+      "params": {
+        "asset": "robot"
+      }
+    },
+    {
+      "id": "animated",
+      "kind": "animation.author",
+      "depends": [
+        "rigged"
+      ],
+      "params": {
+        "asset": "rigged",
+        "clips": [
+          {
+            "name": "wave",
+            "tracks": [
+              {
+                "node": "rig_right_shoulder",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  0.5,
+                  1.5,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    135
+                  ],
+                  [
+                    0,
+                    0,
+                    135
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              {
+                "node": "rig_right_elbow",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  0.5,
+                  0.75,
+                  1,
+                  1.25,
+                  1.5,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    25
+                  ],
+                  [
+                    0,
+                    0,
+                    65
+                  ],
+                  [
+                    0,
+                    0,
+                    25
+                  ],
+                  [
+                    0,
+                    0,
+                    65
+                  ],
+                  [
+                    0,
+                    0,
+                    25
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              },
+              {
+                "node": "rig_head",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  1,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    15,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "name": "idle",
+            "tracks": [
+              {
+                "node": "rig_torso",
+                "path": "rotation_deg",
+                "times": [
+                  0,
+                  1,
+                  2
+                ],
+                "values": [
+                  [
+                    0,
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    0,
+                    2
+                  ],
+                  [
+                    0,
+                    0,
+                    0
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "baked",
+      "kind": "animation.bake",
+      "depends": [
+        "animated"
+      ],
+      "params": {
+        "asset": "animated",
+        "clip": "wave",
+        "name": "wave_30fps",
+        "start": 0,
+        "end": 2,
+        "fps": 30
+      }
+    },
+    {
+      "id": "reach",
+      "kind": "animation.ik",
+      "depends": [
+        "rigged"
+      ],
+      "params": {
+        "asset": "rigged",
+        "name": "reach",
+        "chain": [
+          "rig_right_shoulder",
+          "rig_right_elbow",
+          "rig_right_wrist"
+        ],
+        "times": [
+          0,
+          0.6,
+          1.2,
+          1.8,
+          2.4
+        ],
+        "targets": [
+          [
+            0.46,
+            0.95,
+            0.12
+          ],
+          [
+            0.65,
+            1.12,
+            0.25
+          ],
+          [
+            0.69,
+            1.35,
+            0.2
+          ],
+          [
+            0.65,
+            1.12,
+            0.25
+          ],
+          [
+            0.46,
+            0.95,
+            0.12
+          ]
+        ],
+        "pole": [
+          0.9,
+          0.9,
+          -0.4
+        ]
+      }
+    },
+    {
+      "id": "retargeted",
+      "kind": "animation.retarget",
+      "depends": [
+        "rigged",
+        "animated"
+      ],
+      "params": {
+        "asset": "rigged",
+        "motion_asset": "animated",
+        "clip": "wave",
+        "name": "left_wave",
+        "mapping": {
+          "rig_right_shoulder": "rig_left_shoulder",
+          "rig_right_elbow": "rig_left_elbow"
+        },
+        "axis_corrections": {
+          "rig_right_shoulder": [
+            0,
+            180,
+            0
+          ],
+          "rig_right_elbow": [
+            0,
+            180,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

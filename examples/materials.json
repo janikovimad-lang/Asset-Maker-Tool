@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "rusted_steel",
+      "kind": "material.detail",
+      "params": {
+        "style": "rusted_steel",
+        "size": 512,
+        "seed": 42,
+        "tile_m": 1,
+        "cells": 6
+      }
+    },
+    {
+      "id": "plaster",
+      "kind": "material.detail",
+      "params": {
+        "style": "plaster",
+        "size": 512,
+        "seed": 42,
+        "tile_m": 1,
+        "cells": 6
+      }
+    },
+    {
+      "id": "asphalt",
+      "kind": "material.detail",
+      "params": {
+        "style": "asphalt",
+        "size": 512,
+        "seed": 42,
+        "tile_m": 1,
+        "cells": 6
+      }
+    },
+    {
+      "id": "cobblestone",
+      "kind": "material.detail",
+      "params": {
+        "style": "cobblestone",
+        "size": 512,
+        "seed": 42,
+        "tile_m": 1,
+        "cells": 6
+      }
+    },
+    {
+      "id": "ceramic_tiles",
+      "kind": "material.detail",
+      "params": {
+        "style": "ceramic_tiles",
+        "size": 512,
+        "seed": 42,
+        "tile_m": 1,
+        "cells": 6
+      }
+    },
+    {
+      "id": "wood_planks",
+      "kind": "material.detail",
+      "params": {
+        "style": "wood_planks",
+        "size": 512,
+        "seed": 42,
+        "tile_m": 1,
+        "cells": 6
+      }
+    },
+    {
+      "id": "slate",
+      "kind": "material.detail",
+      "params": {
+        "style": "slate",
+        "size": 512,
+        "seed": 42,
+        "tile_m": 1,
+        "cells": 6
+      }
+    },
+    {
+      "id": "painted_metal",
+      "kind": "material.detail",
+      "params": {
+        "style": "painted_metal",
+        "size": 512,
+        "seed": 42,
+        "tile_m": 1,
+        "cells": 6
+      }
+    },
+    {
+      "id": "weathered_panels",
+      "kind": "material.layered",
+      "depends": [
+        "painted_metal",
+        "rusted_steel"
+      ],
+      "params": {
+        "base": "painted_metal",
+        "size": 512,
+        "tile_m": 1,
+        "layers": [
+          {
+            "material": "rusted_steel",
+            "mask": {
+              "kind": "noise",
+              "coverage": 0.28,
+              "scale": 12,
+              "seed": 49,
+              "softness": 0.4
+            },
+            "height_offset_mm": -0.6
+          }
+        ]
+      }
+    },
+    {
+      "id": "photo_intake",
+      "kind": "material.photo",
+      "params": {
+        "source": "synthetic_source.png",
+        "height_source": "synthetic_height.png",
+        "license": "AMT synthetic test fixture",
+        "size": 512,
+        "tile_m": 1,
+        "delight": 0.8,
+        "roughness": 0.82
+      }
+    },
+    {
+      "id": "custom_channels",
+      "kind": "texture.channels",
+      "depends": [
+        "weathered_panels"
+      ],
+      "params": {
+        "size": 512,
+        "channels": {
+          "R": {
+            "asset": "weathered_panels",
+            "channel": "B"
+          },
+          "G": {
+            "asset": "weathered_panels",
+            "channel": "R"
+          },
+          "B": 0,
+          "A": {
+            "asset": "weathered_panels",
+            "channel": "G",
+            "invert": true
+          }
+        }
+      }
+    },
+    {
+      "id": "panel_model",
+      "kind": "model.assembly",
+      "depends": [
+        "weathered_panels"
+      ],
+      "params": {
+        "parts": [
+          {
+            "name": "panel",
+            "shape": "box",
+            "size": [
+              1,
+              0.65,
+              0.06
+            ],
+            "bevel": 0.006,
+            "material": "weathered_panels",
+            "uv_tile_m": 1
+          }
+        ]
+      }
+    }
+  ]
+}

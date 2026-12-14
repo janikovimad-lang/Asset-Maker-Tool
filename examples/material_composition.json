@@ -1,0 +1,606 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "woven_composite",
+      "kind": "material.compose",
+      "params": {
+        "tile_m": 0.12,
+        "size": 1024,
+        "seed": 19,
+        "fields": {
+          "warp": {
+            "kind": "bands",
+            "cycles": [
+              24,
+              0
+            ]
+          },
+          "weft": {
+            "kind": "bands",
+            "cycles": [
+              0,
+              24
+            ]
+          },
+          "over": {
+            "kind": "bands",
+            "cycles": [
+              12,
+              12
+            ]
+          },
+          "cross": {
+            "kind": "combine",
+            "a": "warp",
+            "b": "weft",
+            "op": "mix",
+            "weight": "over"
+          },
+          "fibers": {
+            "kind": "noise",
+            "scale_m": [
+              0.0006,
+              0.008
+            ]
+          },
+          "fine": {
+            "kind": "noise",
+            "scale_m": 0.0012
+          },
+          "groove": {
+            "kind": "remap",
+            "field": "cross",
+            "input": [
+              0.12,
+              0.45
+            ],
+            "output": [
+              1,
+              0
+            ]
+          },
+          "shine": {
+            "kind": "combine",
+            "a": "cross",
+            "b": "fibers",
+            "op": "mix",
+            "weight": 0.18
+          }
+        },
+        "base": {
+          "surface": {
+            "color": {
+              "field": "shine",
+              "low": [
+                0.055,
+                0.065,
+                0.075
+              ],
+              "high": [
+                0.24,
+                0.27,
+                0.29
+              ]
+            },
+            "roughness": {
+              "field": "cross",
+              "range": [
+                0.48,
+                0.24
+              ]
+            },
+            "metallic": 0.05,
+            "ao": {
+              "field": "groove",
+              "range": [
+                1,
+                0.67
+              ]
+            },
+            "height_mm": {
+              "field": "cross",
+              "range": [
+                -0.12,
+                0.12
+              ]
+            }
+          }
+        },
+        "layers": [
+          {
+            "mask": 0.8,
+            "height_mode": "add",
+            "surface": {
+              "height_mm": {
+                "field": "fine",
+                "range": [
+                  -0.012,
+                  0.012
+                ]
+              }
+            }
+          }
+        ],
+        "outputs": [
+          "basecolor",
+          "orm",
+          "normal",
+          "height",
+          "roughness",
+          "metallic",
+          "ao"
+        ]
+      }
+    },
+    {
+      "id": "veined_mineral",
+      "kind": "material.compose",
+      "params": {
+        "tile_m": 0.8,
+        "size": 1024,
+        "seed": 75,
+        "fields": {
+          "warp": {
+            "kind": "noise",
+            "scale_m": 0.12
+          },
+          "strata": {
+            "kind": "bands",
+            "cycles": [
+              2,
+              9
+            ],
+            "warp": "warp",
+            "warp_cycles": 2.2
+          },
+          "vein": {
+            "kind": "remap",
+            "field": "strata",
+            "input": [
+              0.87,
+              0.99
+            ]
+          },
+          "macro": {
+            "kind": "noise",
+            "scale_m": 0.18
+          },
+          "grain": {
+            "kind": "noise",
+            "scale_m": 0.012
+          },
+          "pore": {
+            "kind": "remap",
+            "field": "grain",
+            "input": [
+              0.7,
+              0.96
+            ]
+          },
+          "tone": {
+            "kind": "combine",
+            "a": "strata",
+            "b": "macro",
+            "op": "mix",
+            "weight": 0.64
+          }
+        },
+        "base": {
+          "surface": {
+            "color": {
+              "field": "tone",
+              "low": [
+                0.18,
+                0.25,
+                0.24
+              ],
+              "high": [
+                0.49,
+                0.62,
+                0.56
+              ]
+            },
+            "roughness": {
+              "field": "macro",
+              "range": [
+                0.31,
+                0.53
+              ]
+            },
+            "metallic": 0,
+            "ao": 1,
+            "height_mm": {
+              "field": "grain",
+              "range": [
+                -0.4,
+                0.4
+              ]
+            }
+          }
+        },
+        "layers": [
+          {
+            "mask": "vein",
+            "surface": {
+              "color": {
+                "field": "grain",
+                "low": [
+                  0.58,
+                  0.65,
+                  0.55
+                ],
+                "high": [
+                  0.83,
+                  0.82,
+                  0.68
+                ]
+              },
+              "roughness": 0.3,
+              "height_mm": 0.12
+            }
+          },
+          {
+            "mask": "pore",
+            "height_mode": "add",
+            "surface": {
+              "height_mm": -0.8,
+              "ao": 0.7
+            }
+          }
+        ],
+        "outputs": [
+          "basecolor",
+          "orm",
+          "normal",
+          "height",
+          "roughness",
+          "metallic",
+          "ao"
+        ]
+      }
+    },
+    {
+      "id": "weathered_enamel",
+      "kind": "material.compose",
+      "params": {
+        "tile_m": 0.42,
+        "size": 1024,
+        "seed": 8,
+        "fields": {
+          "coarse": {
+            "kind": "noise",
+            "scale_m": 0.065
+          },
+          "fine": {
+            "kind": "noise",
+            "scale_m": 0.003
+          },
+          "cells": {
+            "kind": "cells",
+            "scale_m": 0.042,
+            "output": "edge",
+            "jitter": 0.85
+          },
+          "cracks": {
+            "kind": "remap",
+            "field": "cells",
+            "input": [
+              0.015,
+              0.09
+            ],
+            "output": [
+              1,
+              0
+            ]
+          },
+          "chip": {
+            "kind": "remap",
+            "field": "coarse",
+            "input": [
+              0.73,
+              0.91
+            ]
+          },
+          "wear": {
+            "kind": "combine",
+            "a": "chip",
+            "b": "cracks",
+            "op": "max"
+          }
+        },
+        "base": {
+          "surface": {
+            "color": {
+              "field": "coarse",
+              "low": [
+                0.06,
+                0.2,
+                0.27
+              ],
+              "high": [
+                0.12,
+                0.41,
+                0.49
+              ]
+            },
+            "roughness": {
+              "field": "fine",
+              "range": [
+                0.19,
+                0.32
+              ]
+            },
+            "metallic": 0,
+            "height_mm": {
+              "field": "fine",
+              "range": [
+                -0.025,
+                0.025
+              ]
+            }
+          }
+        },
+        "layers": [
+          {
+            "mask": "wear",
+            "surface": {
+              "color": {
+                "field": "fine",
+                "low": [
+                  0.12,
+                  0.08,
+                  0.04
+                ],
+                "high": [
+                  0.37,
+                  0.23,
+                  0.13
+                ]
+              },
+              "roughness": 0.83,
+              "metallic": 0.4,
+              "height_mm": -0.2,
+              "ao": 0.85
+            }
+          }
+        ],
+        "outputs": [
+          "basecolor",
+          "orm",
+          "normal",
+          "height",
+          "roughness",
+          "metallic",
+          "ao"
+        ],
+        "save_masks": true
+      }
+    },
+    {
+      "id": "machined_alloy",
+      "kind": "material.compose",
+      "params": {
+        "tile_m": 0.5,
+        "size": 1024,
+        "seed": 32,
+        "fields": {
+          "grain": {
+            "kind": "noise",
+            "scale_m": [
+              0.002,
+              0.048
+            ]
+          },
+          "scratch": {
+            "kind": "remap",
+            "field": "grain",
+            "input": [
+              0.7,
+              0.96
+            ]
+          },
+          "broad": {
+            "kind": "noise",
+            "scale_m": 0.16
+          },
+          "patina": {
+            "kind": "remap",
+            "field": "broad",
+            "input": [
+              0.67,
+              0.9
+            ]
+          },
+          "fine": {
+            "kind": "noise",
+            "scale_m": 0.004
+          }
+        },
+        "base": {
+          "surface": {
+            "color": {
+              "field": "grain",
+              "low": [
+                0.44,
+                0.27,
+                0.095
+              ],
+              "high": [
+                0.76,
+                0.58,
+                0.29
+              ]
+            },
+            "roughness": {
+              "field": "grain",
+              "range": [
+                0.22,
+                0.42
+              ]
+            },
+            "metallic": 1,
+            "height_mm": {
+              "field": "fine",
+              "range": [
+                -0.012,
+                0.012
+              ]
+            }
+          }
+        },
+        "layers": [
+          {
+            "mask": "scratch",
+            "height_mode": "add",
+            "surface": {
+              "roughness": 0.55,
+              "height_mm": -0.055
+            }
+          },
+          {
+            "mask": "patina",
+            "opacity": 0.78,
+            "surface": {
+              "color": [
+                0.13,
+                0.28,
+                0.22
+              ],
+              "roughness": 0.69,
+              "metallic": 0.15
+            }
+          }
+        ],
+        "outputs": [
+          "basecolor",
+          "orm",
+          "normal",
+          "height",
+          "roughness",
+          "metallic",
+          "ao"
+        ]
+      }
+    },
+    {
+      "id": "sealed_mineral",
+      "kind": "material.compose",
+      "params": {
+        "tile_m": 1.6,
+        "size": 1024,
+        "seed": 2,
+        "fields": {
+          "patch": {
+            "kind": "noise",
+            "scale_m": 0.4
+          },
+          "seal": {
+            "kind": "remap",
+            "field": "patch",
+            "input": [
+              0.25,
+              0.78
+            ]
+          }
+        },
+        "base": {
+          "material": "veined_mineral"
+        },
+        "layers": [
+          {
+            "mask": "seal",
+            "surface": {
+              "roughness": 0.18
+            }
+          }
+        ],
+        "outputs": [
+          "basecolor",
+          "orm",
+          "normal",
+          "height"
+        ]
+      },
+      "depends": [
+        "veined_mineral"
+      ]
+    },
+    {
+      "id": "enamel_compact",
+      "kind": "material.optimize",
+      "params": {
+        "material": "weathered_enamel",
+        "max_size": 512,
+        "outputs": [
+          "basecolor",
+          "orm",
+          "normal",
+          "height"
+        ]
+      },
+      "depends": [
+        "weathered_enamel"
+      ]
+    },
+    {
+      "id": "composite_exact",
+      "kind": "material.optimize",
+      "params": {
+        "material": "woven_composite"
+      },
+      "depends": [
+        "woven_composite"
+      ]
+    },
+    {
+      "id": "sample_fixture",
+      "kind": "model.compose",
+      "params": {
+        "definitions": {
+          "panel": {
+            "geometry": {
+              "shape": "box",
+              "size": [
+                0.42,
+                0.022,
+                0.42
+              ],
+              "bevel": 0.006,
+              "tile_m": 0.42
+            },
+            "material": "enamel_compact"
+          },
+          "knob": {
+            "geometry": {
+              "shape": "cylinder",
+              "radius": 0.04,
+              "height": 0.04,
+              "segments": 32
+            },
+            "material": "machined_alloy"
+          }
+        },
+        "parts": [
+          {
+            "name": "panel",
+            "definition": "panel"
+          },
+          {
+            "name": "knob",
+            "definition": "knob",
+            "position": [
+              0,
+              0.032,
+              0
+            ]
+          }
+        ]
+      },
+      "depends": [
+        "enamel_compact",
+        "machined_alloy"
+      ]
+    }
+  ]
+}

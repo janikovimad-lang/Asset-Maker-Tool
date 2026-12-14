@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "assets": [
+    {"id":"oak", "kind":"material.procedural", "params":{"color":[0.48,0.31,0.17],"pattern":"wood","size":256,"seed":8}},
+    {"id":"steel_brush", "kind":"material.procedural", "params":{"color":[0.58,0.61,0.65],"pattern":"brushed","metallic":0.8,"roughness":0.32,"size":128,"seed":11}},
+    {"id":"crate", "kind":"model.prop", "depends":["oak"],"params":{"style":"crate","material":"oak"},"budget":{"max_bytes":1000000,"max_triangles":25000}},
+    {"id":"drum", "kind":"model.prop","params":{"style":"barrel","origin":"center"}},
+    {"id":"bench", "kind":"model.prop","params":{"style":"workbench"}},
+    {"id":"hammer", "kind":"model.prop","params":{"style":"hammer"}},
+    {"id":"duct", "kind":"model.pipe","depends":["steel_brush"],"params":{"points":[[0,0,0],[1.5,0,0],[1.5,0,1.3],[1.5,1,1.3]],"radius":0.12,"wall":0.012,"bend_radius":0.25,"material":"steel_brush"}},
+    {"id":"mechanism", "kind":"model.assembly","params":{"parts":[{"name":"base","shape":"box","size":[0.5,0.12,0.5],"position":[0,0.06,0],"bevel":0.01,"material":"paint"},{"name":"rod","shape":"cylinder","radius":0.06,"height":0.6,"position":[0,0.42,0]}],"animations":[{"name":"stroke","part":"rod","times":[0,0.8,1.6],"offsets":[[0,0,0],[0,0.15,0],[0,0,0]]}],"collider":"none"}},
+    {"id":"smoke", "kind":"vfx.flipbook","params":{"kind":"smoke","frames":16,"size":128,"seed":4}},
+    {"id":"fire", "kind":"vfx.flipbook","params":{"kind":"fire","frames":16,"size":128,"seed":9}},
+    {"id":"spark", "kind":"vfx.flipbook","params":{"kind":"spark","frames":12,"size":64}},
+    {"id":"shock_ring", "kind":"vfx.flipbook","params":{"kind":"ring","frames":12,"size":128}},
+    {"id":"metal_hit", "kind":"audio.impact","params":{"style":"metal","variants":3,"seed":7}},
+    {"id":"wood_hit", "kind":"audio.impact","params":{"style":"wood","variants":2,"seed":5}}
+  ]
+}

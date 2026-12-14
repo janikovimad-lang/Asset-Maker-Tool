@@ -1,0 +1,8 @@
+{
+  "source": {"material":"steel","form":"solid","size":0.36},
+  "targets": ["wood","steel","glass","concrete","plastic"],
+  "actions": ["impact","scrape"],
+  "forces": [0.25,0.5,1.0],
+  "variants": 6,
+  "seed": 42
+}

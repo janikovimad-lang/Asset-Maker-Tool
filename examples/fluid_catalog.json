@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "assets": [
+    {
+      "id": "fluid_sample",
+      "kind": "fluid.compose",
+      "params": {
+        "mode": "channel",
+        "size": 48,
+        "frames": 8,
+        "columns": 4,
+        "duration_s": 1,
+        "physical": {
+          "speed_m_s": 0.3
+        },
+        "path": {
+          "points": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0.6,
+              0,
+              0.1
+            ],
+            [
+              1,
+              0.02,
+              0.4
+            ]
+          ],
+          "width_m": 0.2,
+          "depth_m": 0.035
+        }
+      }
+    }
+  ]
+}
