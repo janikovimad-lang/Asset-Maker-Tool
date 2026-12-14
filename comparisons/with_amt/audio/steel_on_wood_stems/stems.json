@@ -1,0 +1,29 @@
+{
+  "rate": 48000,
+  "gain": 0.9546067695705773,
+  "pre_master": true,
+  "loop": false,
+  "stems": [
+    {
+      "name": "attack",
+      "file": "attack.wav",
+      "frames": 57600,
+      "channels": 1,
+      "bits": 24
+    },
+    {
+      "name": "source",
+      "file": "source.wav",
+      "frames": 57600,
+      "channels": 1,
+      "bits": 24
+    },
+    {
+      "name": "target",
+      "file": "target.wav",
+      "frames": 57600,
+      "channels": 1,
+      "bits": 24
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "without_amt": {
+    "valve": {
+      "triangles": 11756,
+      "vertices": 8084,
+      "bytes": 335676,
+      "bounds_m": [
+        1.4500000476837158,
+        1.2419999837875366,
+        0.7449999749660492
+      ],
+      "warnings": []
+    },
+    "fracture": {
+      "triangles": 196,
+      "vertices": 588,
+      "bytes": 27528,
+      "bounds_m": [
+        1.4287843704223633,
+        1.40370774269104,
+        1.3982847929000854
+      ],
+      "warnings": [],
+      "fragments": 9,
+      "volume_m3": 1.0000000000000002
+    },
+    "material": {
+      "resolution": [
+        512,
+        512
+      ],
+      "tile_m": 0.4,
+      "maps": [
+        "basecolor",
+        "orm",
+        "normal",
+        "height"
+      ],
+      "total_map_bytes": 1059318
+    },
+    "audio": {
+      "steel_on_steel": {
+        "duration_s": 1.2,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -20.531205103152878,
+        "normalization_gain_db": -0.3671028389406525
+      },
+      "steel_on_concrete": {
+        "duration_s": 1.2,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -24.345672295173365,
+        "normalization_gain_db": 0.31593277906185513
+      },
+      "steel_on_wood": {
+        "duration_s": 1.2,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -25.45267954466389,
+        "normalization_gain_db": -2.0027166318803644
+      }
+    }
+  },
+  "with_amt": {
+    "valve": {
+      "triangles": 10732,
+      "vertices": 10286,
+      "bytes": 499460,
+      "bounds_m": [
+        1.4500000476837158,
+        1.2419999837875366,
+        0.7449999749660492
+      ],
+      "warnings": []
+    },
+    "fracture": {
+      "triangles": 904,
+      "vertices": 2712,
+      "bytes": 113048,
+      "bounds_m": [
+        1.4287843704223633,
+        1.40370774269104,
+        1.3982847929000854
+      ],
+      "warnings": [],
+      "fragments": 9,
+      "volume_m3": 0.9999999999999999
+    },
+    "material": {
+      "resolution": [
+        512,
+        512
+      ],
+      "tile_m": 0.4,
+      "maps": [
+        "basecolor",
+        "orm",
+        "normal",
+        "height"
+      ],
+      "total_map_bytes": 981322
+    },
+    "audio": {
+      "steel_on_steel": {
+        "duration_s": 1.2,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -22.348982222520103,
+        "normalization_gain_db": -3.5168171810766635
+      },
+      "steel_on_concrete": {
+        "duration_s": 1.2,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -23.462731788835207,
+        "normalization_gain_db": -2.3378311253693638
+      },
+      "steel_on_wood": {
+        "duration_s": 1.2,
+        "sample_rate": 48000,
+        "channels": 1,
+        "peak_dbfs": -2.0,
+        "rms_dbfs": -23.880489887404714,
+        "normalization_gain_db": -2.2280313172528916
+      }
+    }
+  },
+  "methodology": {
+    "baseline_authoring_lines": 106,
+    "amt_authoring_lines": 65,
+    "shared_design_lines": 37,
+    "line_count_method": "Physical lines including comments, blank lines, imports and entry point; shared design/review excluded. Not token count.",
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pillow": "12.3.0",
+    "trimesh": "4.11.1",
+    "matplotlib": "3.10.8",
+    "amt": "1.0.0",
+    "runs": "One authoring implementation per condition, not independent LLM runs."
+  }
+}
